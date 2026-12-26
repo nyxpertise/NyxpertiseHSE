@@ -1,0 +1,582 @@
+﻿.card {
+  position: relative;
+  width: 100%;
+  height: 604px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, #072647fa, #051c36fa);
+  border: 1px solid #436386;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px #00172d55;
+  color: #fff;
+  overflow-anchor: none;
+}
+.card::before {
+  content: '';
+  position: absolute;
+  inset: 0 26px auto;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--home-champagne, #c9a66b),
+    transparent
+  );
+  opacity: 0.65;
+}
+.header {
+  text-align: center;
+  margin-bottom: 18px;
+  flex-shrink: 0;
+}
+.eyebrow {
+  color: var(--home-champagne, #c9a66b);
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  margin-bottom: 10px;
+}
+.header h2 {
+  font-size: clamp(25px, 2.6vw, 32px);
+  line-height: 1.2;
+  font-weight: 550;
+  letter-spacing: -0.8px;
+}
+.header h2 > span {
+  color: var(--home-sky, #7dd3fc);
+}
+.headerDescription {
+  color: var(--home-silver, #bac6d4);
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+.steps {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 18px;
+  flex-shrink: 0;
+}
+.steps li {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+  color: var(--home-silver, #bac6d4);
+}
+.steps li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 14px;
+  left: calc(50% + 21px);
+  width: calc(100% - 42px);
+  height: 1px;
+  background: #436386;
+}
+.stepNumber {
+  width: 29px;
+  height: 29px;
+  border: 1px solid #617f9e;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #113453;
+  font-size: 12px;
+}
+.stepNumber svg {
+  width: 15px;
+  height: 15px;
+}
+.steps .activeStep .stepNumber {
+  background: var(--blue);
+  border-color: var(--home-sky, #7dd3fc);
+  color: white;
+  box-shadow: 0 0 0 3px #7dd3fc0a;
+}
+.stepLabel {
+  font-size: 10px;
+  line-height: 1.4;
+}
+.form {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.stage {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  padding: 3px;
+  animation: step-enter 0.4s var(--ease-enter);
+}
+.questionHeader {
+  margin-bottom: 14px;
+}
+.question {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0;
+}
+.question:focus,
+.success h3:focus {
+  outline: none;
+}
+.stepCounter {
+  color: var(--home-sky, #7dd3fc);
+  font-size: 10px;
+  letter-spacing: 0.6px;
+  margin-bottom: 6px;
+}
+.introduction {
+  color: var(--home-silver, #bac6d4);
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 5px;
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.choice {
+  display: grid;
+  grid-template-columns: 22px minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  gap: 2px 9px;
+  min-width: 0;
+  min-height: 49px;
+  padding: 8px 10px;
+  text-align: left;
+  background: #103451;
+  border: 1px solid #3b607d;
+  border-radius: 10px;
+  color: #e6f1fb;
+  transition:
+    border-color 0.35s var(--ease),
+    background 0.35s var(--ease),
+    transform 0.35s var(--ease);
+}
+.choiceTop,
+.choiceIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.choiceTop {
+  grid-row: 1 / span 2;
+}
+.choiceIcon svg {
+  width: 21px;
+  height: 21px;
+  color: var(--home-sky, #7dd3fc);
+}
+.choiceTitle {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+.choiceDescription,
+.choiceArrow {
+  display: none;
+}
+.developing {
+  grid-column: 2;
+  color: var(--home-champagne, #c9a66b);
+  font-size: 9px;
+  line-height: 1.3;
+}
+.choice:hover,
+.choice[aria-pressed='true'] {
+  border-color: var(--home-sky, #7dd3fc);
+  background: #18516e;
+  transform: translateY(-1px);
+}
+.card :focus-visible {
+  outline: 2px solid var(--home-sky, #7dd3fc);
+  outline-offset: 2px;
+}
+.fields {
+  display: grid;
+  gap: 14px;
+}
+.contactFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+.field label {
+  color: #d2e4f5;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.field label > span {
+  color: var(--home-sky, #7dd3fc);
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 11px;
+  border: 1px solid #55758f;
+  border-radius: 8px;
+  background: #0b2d4b;
+  color: white;
+  color-scheme: dark;
+  font: inherit;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.field input::placeholder,
+.field textarea::placeholder {
+  color: var(--home-silver, #bac6d4);
+  opacity: 1;
+}
+.field textarea {
+  height: 78px;
+  min-height: 78px;
+  resize: none;
+}
+.help {
+  font-size: 10px;
+  line-height: 1.4;
+  color: var(--home-silver, #bac6d4);
+}
+.card :global(.form-error) {
+  color: #ffdfd0;
+  font-size: 11px;
+  line-height: 1.4;
+  margin: 0;
+}
+.consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 12px;
+  color: var(--home-silver, #bac6d4);
+  font-size: 11px;
+  line-height: 1.45;
+}
+.consent input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: var(--blue);
+  margin-top: 1px;
+}
+.consent a {
+  color: var(--home-sky, #7dd3fc);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.actions {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 12px;
+  flex-shrink: 0;
+}
+.primary,
+.back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 8px;
+}
+.primary {
+  flex: 1;
+  color: white;
+  background: var(--blue);
+  border: 1px solid #5cadd8;
+  transition: background 0.35s var(--ease);
+}
+.primary:hover {
+  background: #0065a4;
+}
+.back {
+  padding-inline: 0;
+  background: transparent;
+  border: 1px solid transparent;
+  color: #d2e4f5;
+}
+.primary svg,
+.back svg {
+  width: 17px;
+  height: 17px;
+}
+.primary:disabled,
+.back:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.privacy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+  margin-top: 14px;
+  color: var(--home-silver, #bac6d4);
+  font-size: 10px;
+  line-height: 1.4;
+}
+.privacy svg {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+.error {
+  font-size: 11px;
+  line-height: 1.4;
+  padding: 8px 10px;
+  margin-top: 10px;
+  border: 1px solid #a9726b;
+  border-radius: 8px;
+  background: #592c2b;
+  color: #ffdfd0;
+  overflow-wrap: anywhere;
+}
+.success {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  text-align: center;
+}
+.successIcon {
+  color: #8ee1ce;
+}
+.success h3 {
+  font-size: 23px;
+  line-height: 1.4;
+}
+.success p {
+  font-size: 14px;
+  color: #d2e4f5;
+  line-height: 1.6;
+}
+.success .primary {
+  flex: none;
+  width: 100%;
+}
+.spinner {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Only a fade: the choices stay still, ready to be clicked. */
+@keyframes step-enter {
+  from {
+    opacity: 0.4;
+  }
+}
+@media (min-width: 981px) and (max-width: 1190px) {
+  .card {
+    height: 652px;
+    padding: 23px;
+  }
+  .choice {
+    padding-inline: 8px;
+  }
+}
+@media (max-width: 980px) {
+  .card {
+    height: 596px;
+  }
+}
+@media (max-width: 600px) {
+  .card {
+    height: 756px;
+    padding: 24px 20px;
+  }
+  .header {
+    margin-bottom: 22px;
+  }
+  .steps {
+    margin-bottom: 22px;
+  }
+  .choice {
+    min-height: 66px;
+    padding: 10px 8px;
+    gap: 4px 7px;
+  }
+  .choiceTitle {
+    font-size: 12px;
+  }
+  .contactFields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .fields {
+    gap: 18px;
+  }
+  .field textarea {
+    height: 100px;
+  }
+  .consent {
+    margin-top: 16px;
+  }
+}
+@media (max-width: 360px) {
+  .card {
+    height: 849px;
+  }
+  .choice {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    min-height: 84px;
+    padding: 8px 5px;
+  }
+  .choiceTop {
+    grid-row: auto;
+  }
+  .developing {
+    grid-column: 1;
+    font-size: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stage,
+  .spinner {
+    animation: none;
+  }
+  .choice,
+  .primary {
+    transition: none;
+  }
+  .choice:hover {
+    transform: none;
+  }
+}
+/* Keep the progress compact so validation messages also fit in the fixed card. */
+@media (min-width: 601px) {
+  .steps li {
+    flex-direction: row;
+    justify-content: center;
+    gap: 6px;
+  }
+  .steps li:not(:last-child)::after {
+    display: none;
+  }
+  .steps {
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #43638666;
+  }
+  .stepLabel {
+    font-size: 10px;
+  }
+  .questionHeader {
+    margin-bottom: 10px;
+  }
+  .fields {
+    gap: 12px;
+  }
+  .field textarea {
+    height: 64px;
+    min-height: 64px;
+  }
+  .header {
+    margin-bottom: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .contactFields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .contactFields > .field:nth-child(n + 3) {
+    grid-column: 1 / -1;
+  }
+}
+.detailsStage {
+  display: flex;
+  flex-direction: column;
+}
+.detailsStage .fields {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.detailsStage .fields:has(textarea) > .field:last-child {
+  flex: 1;
+  min-height: 0;
+}
+.detailsStage .field textarea {
+  flex: 1;
+  height: auto;
+  min-height: 44px;
+}
+.detailsStage .combinedFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 12px;
+}
+.combinedFields > .field:last-child {
+  grid-column: 1 / -1;
+}
+.contactStage {
+  display: flex;
+  flex-direction: column;
+}
+.contactStage .questionHeader,
+.contactStage .consent,
+.contactStage > .error,
+.contactStage > :global(.form-error) {
+  flex-shrink: 0;
+}
+.contactStage .contactFields {
+  flex: 1;
+  min-height: 0;
+  grid-auto-rows: minmax(min-content, 1fr);
+}
+.contactStage .field {
+  justify-content: center;
+}
+.contactStage .field input {
+  flex: 1;
+  max-height: 64px;
+}
+.contactStage .consent {
+  margin-top: 16px;
+}
+@media (max-width: 980px) {
+  .eyebrow,
+  .stepLabel,
+  .privacy {
+    font-size: 12px;
+  }
+}
+@media (max-width: 600px) {
+  .stepLabel {
+    text-align: center;
+  }
+}

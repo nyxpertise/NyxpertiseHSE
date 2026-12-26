@@ -1,0 +1,1433 @@
+[
+  {
+    "path": "/",
+    "template": "Page dédiée",
+    "file": "src/app/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/a-propos",
+    "template": "Page dédiée",
+    "file": "src/app/a-propos/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services",
+    "template": "Page dédiée",
+    "file": "src/app/services/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications",
+    "template": "Page dédiée",
+    "file": "src/app/certifications/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs",
+    "template": "Page dédiée",
+    "file": "src/app/secteurs/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/solutions",
+    "template": "Page dédiée",
+    "file": "src/app/solutions/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/solutions/leganyx",
+    "template": "Page dédiée",
+    "file": "src/app/solutions/leganyx/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/solutions/veille-reglementaire",
+    "template": "Page dédiée",
+    "file": "src/app/solutions/veille-reglementaire/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/zones-intervention",
+    "template": "Page dédiée",
+    "file": "src/app/zones-intervention/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/actualites",
+    "template": "Page dédiée",
+    "file": "src/app/actualites/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/ressources",
+    "template": "Page dédiée",
+    "file": "src/app/ressources/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/contact",
+    "template": "Page dédiée",
+    "file": "src/app/contact/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/demande-devis",
+    "template": "Page dédiée",
+    "file": "src/app/demande-devis/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/mentions-legales",
+    "template": "Page dédiée",
+    "file": "src/app/mentions-legales/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/politique-confidentialite",
+    "template": "Page dédiée",
+    "file": "src/app/politique-confidentialite/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + Page dédiée",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/diagnostic-initial",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/systeme-management",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/management-risques",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/preparation-certification",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/amelioration-continue",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-9001",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-14001",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-45001",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-27001",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-22000",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-50001",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-37001",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-13485",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-17020",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/cartographie-processus",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/documentation",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/indicateurs-performance",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/gestion-non-conformites",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-22301",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/conseil-accompagnement-iso/iso-37301",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-interne",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-fournisseur",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-blanc",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-hse",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-securite-alimentaire",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-conformite-reglementaire",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-seconde-partie",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-diagnostic",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-processus",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-performance",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/audit-certification/audit-qhse-integre",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/systemes-management-iso",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/auditeur-interne",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/securite-alimentaire-haccp",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/prevention-risques-hse",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/conformite-reglementaire",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/iso-9001",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/iso-14001",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/iso-45001",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/iso-22000",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/iso-27001",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/techniques-audit",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/risques-professionnels",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/risques-environnementaux",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/securite-industrielle",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/brcgs",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/ifs",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/fssc-22000",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/gestion-urgences",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/amelioration-continue",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/interentreprises",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/intra-entreprise",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/sur-mesure",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/iso-17025",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/metrologie",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/formation-professionnelle/gestion-non-conformites",
+    "template": "OfferingDetail / formation",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / formation",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/equipements-travail",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/installations-industrielles",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/installations-electriques",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/equipements-pression",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/iso-17020",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/appareils-levage",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/equipements-securite",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/installations-a-risques",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/inspection-controle-reglementaire/controles-specifiques",
+    "template": "OfferingDetail / inspection en développement",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail / inspection en développement",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/veille-reglementaire-conformite",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/veille-reglementaire-conformite/veille-hse",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/veille-reglementaire-conformite/registre-exigences-legales",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/veille-reglementaire-conformite/evaluation-conformite",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/veille-reglementaire-conformite/pilotage-digital",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/veille-reglementaire-conformite/textes-reglementaires",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/veille-reglementaire-conformite/suivi-reglementaire",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/veille-reglementaire-conformite/mise-en-conformite",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires/iso-17025",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires/accreditation-semac",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires/metrologie",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires/gestion-equipements",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires/validation-methodes",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires/incertitudes-mesure",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires/audit-interne",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/expertise-laboratoires/comparaisons-interlaboratoires",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/lean-management",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/lean-management/management-strategique",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/lean-management/excellence-organisationnelle",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/lean-management/optimisation-processus",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/lean-management/performance-operationnelle",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/environnement-qhse",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/environnement-qhse/gestion-dechets-rejets",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/environnement-qhse/impacts-environnementaux",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/environnement-qhse/risques-operationnels",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/environnement-qhse/continuite-activite",
+    "template": "OfferingDetail",
+    "file": "src/app/services/[category]/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + OfferingDetail",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/marquage-ce",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/services/certification-produits",
+    "template": "ServiceDetail",
+    "file": "src/app/services/[category]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ServiceDetail",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-9001",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-14001",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-45001",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-27001",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-22000",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-50001",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-37001",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-13485",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/iso-22301",
+    "template": "CertificationPage",
+    "file": "src/app/certifications/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + CertificationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/industrie-metallurgie",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/automobile",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/agroalimentaire",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/agriculture-elevage",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/transport-logistique",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/activites-portuaires",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/btp-construction",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/energie",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/chimie-pharmaceutique",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/dispositifs-medicaux",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/services-tertiaire",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/laboratoires-essais-etalonnage",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/laboratoires-environnementaux",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/organismes-techniques",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/secteurs/institutions-publiques",
+    "template": "SectorPage",
+    "file": "src/app/secteurs/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SectorPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/actualites/preparer-demarche-certification-iso",
+    "template": "ArticlePage",
+    "file": "src/app/actualites/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ArticlePage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/actualites/audit-interne-outil-progres",
+    "template": "ArticlePage",
+    "file": "src/app/actualites/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ArticlePage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/actualites/organiser-veille-reglementaire-hse",
+    "template": "ArticlePage",
+    "file": "src/app/actualites/[slug]/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + ArticlePage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/solutions/worldlexnet",
+    "template": "EditorialPage",
+    "file": "src/app/solutions/worldlexnet/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/notre-equipe",
+    "template": "EditorialPage",
+    "file": "src/app/notre-equipe/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/nos-partenaires",
+    "template": "EditorialPage",
+    "file": "src/app/nos-partenaires/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/ll-c-certification",
+    "template": "EditorialPage",
+    "file": "src/app/certifications/ll-c-certification/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/certifications/processus-certification",
+    "template": "EditorialPage",
+    "file": "src/app/certifications/processus-certification/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/solutions/worldlex",
+    "template": "EditorialPage",
+    "file": "src/app/solutions/worldlex/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/ressources/guides",
+    "template": "EditorialPage",
+    "file": "src/app/ressources/guides/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/ressources/documents",
+    "template": "EditorialPage",
+    "file": "src/app/ressources/documents/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/politique-cookies",
+    "template": "EditorialPage",
+    "file": "src/app/politique-cookies/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + EditorialPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/zones-intervention/casablanca",
+    "template": "LocationPage",
+    "file": "src/app/zones-intervention/[ville]/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + LocationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/zones-intervention/rabat",
+    "template": "LocationPage",
+    "file": "src/app/zones-intervention/[ville]/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + LocationPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/zones-intervention/tanger",
+    "template": "LocationPage",
+    "file": "src/app/zones-intervention/[ville]/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + LocationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/zones-intervention/kenitra",
+    "template": "LocationPage",
+    "file": "src/app/zones-intervention/[ville]/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + LocationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/zones-intervention/agadir",
+    "template": "LocationPage",
+    "file": "src/app/zones-intervention/[ville]/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + LocationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/zones-intervention/marrakech",
+    "template": "LocationPage",
+    "file": "src/app/zones-intervention/[ville]/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + LocationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/zones-intervention/zones-industrielles",
+    "template": "LocationPage",
+    "file": "src/app/zones-intervention/[ville]/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + LocationPage",
+    "sampled": false,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/ressources/faq",
+    "template": "FaqDirectory",
+    "file": "src/app/ressources/faq/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + FaqDirectory",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/solutions/leganyx/demande-demo",
+    "template": "DemoPage",
+    "file": "src/app/solutions/leganyx/demande-demo/page.tsx",
+    "indexable": false,
+    "visualFamily": "Système visuel partagé + DemoPage",
+    "sampled": true,
+    "metadataPreserved": true
+  },
+  {
+    "path": "/plan-du-site",
+    "template": "SiteMapPage",
+    "file": "src/app/plan-du-site/page.tsx",
+    "indexable": true,
+    "visualFamily": "Système visuel partagé + SiteMapPage",
+    "sampled": false,
+    "metadataPreserved": true
+  }
+]

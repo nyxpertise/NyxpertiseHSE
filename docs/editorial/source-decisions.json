@@ -1,0 +1,453 @@
+{
+  "consultation": "2026-12-14",
+  "p2": [
+    [
+      1,
+      "Cabinet marocain ; conseil, audit, accompagnement, formation, conformité ; nouvelle phrase institutionnelle",
+      "/a-propos",
+      "Intégrée",
+      "Périmètre institutionnel ; signature existante conservée."
+    ],
+    [
+      1,
+      "18 ans, plus de 300 missions, environ 450 jours, deux partenariats",
+      "/a-propos",
+      "À confirmer",
+      "Attribution et période non établies ; companyStatistics.enabled reste false."
+    ],
+    [
+      1,
+      "Agrément LL-C et accréditation attribuée à l’IAF",
+      "/certifications/ll-c-certification",
+      "À confirmer",
+      "Ne pas publier cette attribution ; demander certificat d’accréditation et mandat."
+    ],
+    [
+      2,
+      "Schéma : six domaines, dont Lean Management, marquage CE et certification de produits",
+      "/services",
+      "Intégrée",
+      "Domaines répartis dans les catégories existantes ; le formulaire conserve six choix."
+    ],
+    [
+      3,
+      "Neuf référentiels : 9001, 14001, 45001, 22000, 27001, 50001, 37001, 22301, 13485",
+      "/certifications",
+      "Intégrée",
+      "Pages existantes conservées ; conditions de chaque demande examinées avec l’organisme."
+    ],
+    [
+      3,
+      "Représentation non exclusive au Maroc et coordination LL-C",
+      "/certifications/ll-c-certification",
+      "À confirmer",
+      "Rôle général conservé ; mention non exclusive en attente du mandat."
+    ],
+    [
+      4,
+      "WORLDLEX : veille, textes, obligations, conformité et risques ; plateforme WORLDLEXNET",
+      "/solutions/worldlexnet",
+      "Intégrée",
+      "Relais local ; périmètre de couverture et conditions précisés dans l’offre."
+    ],
+    [
+      4,
+      "Environnement, SST, sécurité industrielle et alimentaire ; ISO 37301 et 37001",
+      "/services/veille-reglementaire-conformite",
+      "Intégrée",
+      "Renvois vers accompagnement et évaluation ; pas de garantie de conformité."
+    ],
+    [
+      5,
+      "Diagnostic, documentation, sensibilisation, audits et suivi ; TPE, PME, grandes entreprises",
+      "/services/conseil-accompagnement-iso",
+      "Intégrée",
+      "Méthode et fiches adaptées ; décision du certificateur distincte."
+    ],
+    [
+      5,
+      "ISO 22001 et ISO 18001 dans une liste de systèmes de management",
+      "/services/conseil-accompagnement-iso",
+      "Intégrée",
+      "Sens métier conservé avec ISO 22000 et ISO 45001 ; URLs inchangées."
+    ],
+    [
+      5,
+      "BRC, IFS et SMETA dans la liste commerciale",
+      "/services/formation-professionnelle",
+      "Brouillon",
+      "BRCGS et IFS traités en formation ; SMETA reste hors navigation et sitemap."
+    ],
+    [
+      6,
+      "Audits interne, à blanc, conformité, processus et diagnostic ; évaluation, plan d’action, suivi",
+      "/services/audit-certification",
+      "Intégrée",
+      "Onze fiches différenciées et méthode de restitution."
+    ],
+    [
+      6,
+      "Qualifications individuelles IRCA et certifications attestées",
+      "/notre-equipe",
+      "À confirmer",
+      "Noms des titulaires, références, validité et droit de publication manquants."
+    ],
+    [
+      6,
+      "Expérience multisectorielle : industrie, alimentaire, automobile, chimie, logistique, services",
+      "/secteurs",
+      "Intégrée",
+      "Enjeux sectoriels ; aucune nouvelle référence client nominative."
+    ],
+    [
+      7,
+      "Laboratoires : diagnostic, coordination, accompagnement, audit, amélioration, évaluation externe",
+      "/services/expertise-laboratoires",
+      "Intégrée",
+      "Dernière étape formulée préparation à l’évaluation ; décision hors cabinet."
+    ],
+    [
+      7,
+      "Maîtrise documentaire, enregistrements, compétences, équipements et étalonnages",
+      "/services/expertise-laboratoires/iso-17025",
+      "Intégrée",
+      "Également gestion des équipements et formation ISO/IEC 17025."
+    ],
+    [
+      7,
+      "Traçabilité, validation et vérification des méthodes, incertitudes",
+      "/services/expertise-laboratoires/metrologie",
+      "Intégrée",
+      "Fiches validation-methodes et incertitudes-mesure associées."
+    ],
+    [
+      7,
+      "Validité des résultats, essais d’aptitude, comparaisons interlaboratoires",
+      "/services/expertise-laboratoires/comparaisons-interlaboratoires",
+      "Intégrée",
+      "Préparation et exploitation ; aucune organisation d’essais annoncée."
+    ],
+    [
+      7,
+      "Risques, non-conformités, audits système et techniques ; préparation SEMAC",
+      "/services/expertise-laboratoires/accreditation-semac",
+      "Intégrée",
+      "Fiches audit-interne et formation gestion-non-conformites distinctes."
+    ],
+    [
+      8,
+      "Déchets, rejets, impacts, risques professionnels, risques opérationnels et continuité",
+      "/services/environnement-qhse",
+      "Intégrée",
+      "Quatre sous-services et liens vers formation et continuité ISO 22301."
+    ],
+    [
+      8,
+      "Lien laboratoires environnementaux : prélèvements, analyses et surveillance de pollution",
+      "/secteurs/laboratoires-environnementaux",
+      "Intégrée",
+      "Activités attribuées au laboratoire ; cabinet en accompagnement."
+    ],
+    [
+      9,
+      "Formation : audit, ISO/IEC 17025, systèmes ISO, HACCP, métrologie, écarts, risques, veille, progrès",
+      "/services/formation-professionnelle",
+      "Intégrée",
+      "25 fiches ; cas pratiques propres à chaque thème, modalités à convenir."
+    ],
+    [
+      9,
+      "Exercices, cas réels et simulations d’audit",
+      "/services/formation-professionnelle/auditeur-interne",
+      "Intégrée",
+      "Objectifs et exercices adaptés ; aucune durée ni attestation inventée."
+    ],
+    [
+      10,
+      "Montage visuel des référentiels ISO ; aucune attestation nominative",
+      "/certifications",
+      "Intégrée",
+      "Illustration de domaines déjà recensés ; ne constitue pas une preuve d’accréditation."
+    ],
+    [
+      11,
+      "Laboratoires, organismes techniques et institutions publiques comme publics cibles",
+      "/secteurs",
+      "Intégrée",
+      "Quatre pages sectorielles ; institutions présentées comme collaboration possible."
+    ],
+    [
+      11,
+      "Hassani Mohammed ; deux téléphones ; trois courriels",
+      "/contact",
+      "À confirmer",
+      "Téléphones concordants ; courriels et fonction comparés aux variantes historiques."
+    ],
+    [
+      2,
+      "Lean Management et excellence organisationnelle",
+      "/services/lean-management",
+      "Intégrée",
+      "Quatre fiches ; aucune qualification de personne ou résultat chiffré promis."
+    ],
+    [
+      2,
+      "Marquage CE et certification de produits",
+      "/services/certification-produits",
+      "Intégrée",
+      "Deux pages distinctes ; périmètre à qualifier avant proposition, aucun certificat émis par le cabinet."
+    ]
+  ],
+  "oldPages": {
+    "home": [
+      "Présentation, audits, conseil, formation, veille ; longue liste de normes, équipe et contacts",
+      "/",
+      "Partiellement",
+      "Substance générale répartie dans services ; catalogue étendu, qualifications et témoignages non étayés gardés en attente."
+    ],
+    "5080": [
+      "Certification : demande, préparation, évaluation, décision, suivi ; avantages",
+      "/certifications",
+      "Intégrée",
+      "Rôles séparés ; ni reconnaissance universelle ni attribution de certificat au cabinet."
+    ],
+    "5352": [
+      "Qualité, processus, documentation, indicateurs, satisfaction, diagnostic et audit",
+      "/certifications/iso-9001",
+      "Intégrée",
+      "Complète accompagnement et formation ISO 9001 ; promesse de diagnostic gratuit écartée."
+    ],
+    "5374": [
+      "SST, dangers, travailleurs, prévention, intégration QHSE et préparation des audits",
+      "/certifications/iso-45001",
+      "Partiellement",
+      "Fond métier intégré ; références légales et qualifications à vérifier."
+    ],
+    "5420": [
+      "Impacts environnementaux, ressources, surveillance, système intégré et audits",
+      "/certifications/iso-14001",
+      "Partiellement",
+      "Méthode intégrée ; lois et affirmations d’habilitation non reprises."
+    ],
+    "6083": [
+      "Dispositifs médicaux : cycle de vie, fournisseurs, traçabilité et équipements",
+      "/certifications/iso-13485",
+      "Partiellement",
+      "Périmètre recentré sur dispositifs ; généralisation à la pharmacie et caractère obligatoire écartés."
+    ],
+    "6007": [
+      "Management conformité : obligations, gouvernance, risques, contrôles et amélioration",
+      "/services/conseil-accompagnement-iso/iso-37301",
+      "Partiellement",
+      "Fond intégré à l’accompagnement ; page de certification en brouillon faute de périmètre établi."
+    ],
+    "5785": [
+      "Demande par prestation et thématique ; coordonnées et précisions entreprise",
+      "/contact",
+      "Partiellement",
+      "Parcours nouveau conservé ; anciennes habilitations non transposées comme prestations confirmées."
+    ],
+    "4226": [
+      "Auditeurs, terrain, sensibilisation, risques industriels, formation et performance",
+      "/services/formation-professionnelle",
+      "Partiellement",
+      "Thèmes HSE et méthodes intégrés ; qualifications, financement, titres et habilitations en attente."
+    ],
+    "4573": [
+      "Identifier, évaluer, agir, suivre ; alertes, revues et échanges réglementaires",
+      "/services/veille-reglementaire-conformite",
+      "Partiellement",
+      "Méthode enrichie ; fréquence de webinaires, témoignages et garanties non confirmés."
+    ],
+    "3904": [
+      "Responsable, données, finalités, partage, conservation, droits, sécurité et cookies",
+      "/politique-confidentialite",
+      "Partiellement",
+      "Traitements réels du nouveau site conservés ; identifiants légaux et contact droits à confirmer."
+    ],
+    "6003": [
+      "Retours, annulation de formation et certification, remboursements et contacts",
+      "/mentions-legales",
+      "À confirmer",
+      "Conditions contractuelles anciennes non transposées au nouveau site sans validation juridique et commerciale."
+    ]
+  },
+  "d4": [
+    [
+      1,
+      7,
+      "Présentation, organisation et domaines historiques",
+      "/a-propos",
+      "Partiellement"
+    ],
+    [
+      8,
+      8,
+      "Audits et études HSE",
+      "/services/audit-certification",
+      "Partiellement"
+    ],
+    [
+      9,
+      11,
+      "Incendie, systèmes et formations spécialisées",
+      "/services/formation-professionnelle/gestion-urgences",
+      "À confirmer"
+    ],
+    [
+      12,
+      13,
+      "Habilitations et conduite",
+      "/services/formation-professionnelle/securite-industrielle",
+      "À confirmer"
+    ],
+    [
+      14,
+      15,
+      "Sommaire et systèmes de management",
+      "/services/formation-professionnelle/systemes-management-iso",
+      "Intégrée"
+    ],
+    [
+      16,
+      16,
+      "Management environnemental",
+      "/services/formation-professionnelle/iso-14001",
+      "Intégrée"
+    ],
+    [
+      17,
+      17,
+      "Audit environnemental",
+      "/services/formation-professionnelle/techniques-audit",
+      "Intégrée"
+    ],
+    [
+      18,
+      18,
+      "Management SST",
+      "/services/formation-professionnelle/iso-45001",
+      "Intégrée"
+    ],
+    [
+      19,
+      20,
+      "Management intégré QSE-énergie",
+      "/services/formation-professionnelle/systemes-management-iso",
+      "Intégrée"
+    ],
+    [
+      21,
+      21,
+      "Audit intégré",
+      "/services/audit-certification/audit-qhse-integre",
+      "Intégrée"
+    ],
+    [
+      22,
+      22,
+      "Management qualité",
+      "/services/formation-professionnelle/iso-9001",
+      "Intégrée"
+    ],
+    [
+      23,
+      23,
+      "Méthodes d’audit",
+      "/services/formation-professionnelle/auditeur-interne",
+      "Intégrée"
+    ],
+    [
+      24,
+      29,
+      "Marchandises dangereuses et transport",
+      "/secteurs/transport-logistique",
+      "À confirmer"
+    ],
+    [
+      30,
+      31,
+      "Atmosphères explosives",
+      "/services/formation-professionnelle/securite-industrielle",
+      "À confirmer"
+    ],
+    [
+      32,
+      34,
+      "Prévention et entreprises extérieures",
+      "/services/formation-professionnelle/risques-professionnels",
+      "Partiellement"
+    ],
+    [
+      35,
+      37,
+      "Produits chimiques, classification et prévention",
+      "/services/formation-professionnelle/risques-professionnels",
+      "Partiellement"
+    ],
+    [
+      38,
+      40,
+      "Réglementation environnementale et installations",
+      "/services/formation-professionnelle/conformite-reglementaire",
+      "Partiellement"
+    ],
+    [
+      41,
+      41,
+      "Gestion des déchets",
+      "/services/environnement-qhse/gestion-dechets-rejets",
+      "Intégrée"
+    ],
+    [
+      42,
+      43,
+      "Veille et évaluation réglementaire",
+      "/services/veille-reglementaire-conformite",
+      "Intégrée"
+    ],
+    [
+      44,
+      44,
+      "Mesurages, machines et prévention",
+      "/services/marquage-ce",
+      "À confirmer"
+    ],
+    [
+      45,
+      47,
+      "Conseil et formation portuaire",
+      "/secteurs/activites-portuaires",
+      "À confirmer"
+    ],
+    [
+      48,
+      56,
+      "Qualifications et programmes de sûreté maritime",
+      "/secteurs/activites-portuaires",
+      "À confirmer"
+    ],
+    [
+      57,
+      58,
+      "Prévention de la piraterie",
+      "/secteurs/activites-portuaires",
+      "À confirmer"
+    ],
+    [
+      59,
+      62,
+      "Sécurité maritime, ISM, DPA et passagers",
+      "/secteurs/activites-portuaires",
+      "À confirmer"
+    ],
+    [63, 63, "Coordonnées historiques", "/contact", "À confirmer"],
+    [
+      64,
+      64,
+      "Clôture sans information métier nouvelle",
+      "/ressources/documents",
+      "Classée"
+    ]
+  ]
+}

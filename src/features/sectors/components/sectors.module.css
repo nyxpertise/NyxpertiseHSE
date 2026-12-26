@@ -1,0 +1,322 @@
+/* Sectors index: a bright gallery of photographs. */
+.page {
+  padding-block: 28px 96px;
+  background:
+    radial-gradient(60% 50% at 85% 0%, #d6ecfb 0%, transparent 70%),
+    linear-gradient(#f2f8fd, #ffffff 520px);
+  color: var(--deep);
+}
+.page :global(.breadcrumbs) {
+  margin-bottom: 0;
+}
+.page :global(.breadcrumbs) :is(a, span, svg) {
+  color: #35506b;
+}
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 26em);
+  gap: 48px;
+  align-items: end;
+  padding-top: 40px;
+}
+.intro h1 {
+  font-size: clamp(30px, 4vw, 56px);
+  font-weight: 600;
+  line-height: 1.05;
+  letter-spacing: -0.038em;
+  color: var(--deep);
+}
+.intro p {
+  font-size: 17px;
+  line-height: 1.6;
+  text-wrap: pretty;
+  color: #33475c;
+}
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+.toolbar p {
+  font-size: 15px;
+  color: #43566b;
+}
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid #d5e4f1;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px -20px rgb(5 36 70 / 40%);
+}
+.filters button {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  color: #33475c;
+  cursor: pointer;
+  transition:
+    background 0.35s var(--ease),
+    color 0.35s var(--ease);
+}
+.filters button[aria-pressed='true'] {
+  background: var(--deep);
+  color: #ffffff;
+}
+.filters button:focus-visible,
+.gallery a:focus-visible {
+  outline: 3px solid #0065a4;
+  outline-offset: 3px;
+}
+.gallery {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+.gallery ul {
+  display: flex;
+  gap: 12px;
+  height: 420px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.gallery li {
+  display: grid;
+  flex: 1 1 0;
+  min-width: 0;
+  transition: flex-grow 0.6s var(--ease);
+}
+.gallery a {
+  box-shadow: 0 24px 40px -30px rgb(5 36 70 / 70%);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: 20px;
+  border-radius: 14px;
+  background: #0b3159;
+  color: #ffffff;
+}
+.gallery img {
+  z-index: -2;
+  object-fit: cover;
+}
+/* Keeps the white titles readable on every photo. */
+.gallery a::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to top,
+    rgb(3 24 48 / 96%) 0,
+    rgb(3 24 48 / 84%) 90px,
+    rgb(3 24 48 / 0%) 250px
+  );
+  content: '';
+}
+.gallery svg {
+  box-sizing: content-box;
+  align-self: flex-end;
+  padding: 9px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--deep);
+}
+.gallery h2 {
+  max-width: 11em;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: inherit;
+}
+.gallery p {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #e3f0fb;
+}
+.few h2 {
+  max-width: none;
+  font-size: 22px;
+}
+.few p {
+  max-width: 32em;
+  margin-top: 8px;
+}
+
+@media (min-width: 1001px) {
+  /* A fixed width keeps the text from reflowing while a panel opens. */
+  .gallery:not(.few) p {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 340px;
+    opacity: 0;
+    transition: opacity 0.35s var(--ease);
+  }
+  .gallery:not(.few) a > div {
+    transition: translate 0.6s var(--ease);
+  }
+  .gallery:not(.few) h2 {
+    transition: translate 0.6s var(--ease);
+  }
+  .gallery:not(.few) svg {
+    opacity: 0;
+    transition: opacity 0.35s var(--ease);
+  }
+  .gallery:not(.few) li:is(:hover, :focus-within) {
+    flex-grow: 2.3;
+  }
+  .gallery:not(.few) li:is(:hover, :focus-within) h2 {
+    translate: 0 -100px;
+  }
+  .gallery:not(.few) li:is(:hover, :focus-within) p {
+    opacity: 1;
+    transition-delay: 0.22s;
+  }
+  .gallery:not(.few) li:is(:hover, :focus-within) svg {
+    opacity: 1;
+  }
+}
+@media (hover: hover) {
+  .filters button[aria-pressed='false']:hover {
+    background: #e8f2fb;
+    color: var(--deep);
+  }
+}
+@media (max-width: 1000px) {
+  .page {
+    padding-bottom: 64px;
+  }
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .gallery ul {
+    display: contents;
+  }
+  .gallery a {
+    min-height: 320px;
+  }
+  .gallery ul:last-child li:last-child:nth-child(odd) {
+    grid-column: span 2;
+  }
+  .gallery h2 {
+    max-width: none;
+  }
+  .gallery p {
+    margin-top: 6px;
+  }
+  .gallery a::after {
+    background: linear-gradient(
+      to top,
+      rgb(3 24 48 / 96%) 0,
+      rgb(3 24 48 / 84%) 140px,
+      rgb(3 24 48 / 0%) 290px
+    );
+  }
+}
+@media (max-width: 600px) {
+  .page {
+    padding-top: 24px;
+  }
+  .intro {
+    padding-top: 28px;
+  }
+  .toolbar {
+    margin-top: 28px;
+  }
+  .gallery {
+    gap: 8px;
+  }
+  .gallery a {
+    min-height: 210px;
+    padding: 14px 12px;
+    border-radius: 12px;
+  }
+  .gallery h2 {
+    font-size: 15px;
+  }
+  .gallery svg {
+    width: 18px;
+    height: 18px;
+    padding: 7px;
+  }
+  .gallery:not(.few) p {
+    display: none;
+  }
+  .gallery:not(.few) a::after {
+    background: linear-gradient(
+      to top,
+      rgb(3 24 48 / 94%) 0,
+      rgb(3 24 48 / 80%) 60px,
+      rgb(3 24 48 / 0%) 150px
+    );
+  }
+  .few {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .few li:nth-child(n) {
+    grid-column: auto !important;
+  }
+  .few a {
+    min-height: 280px;
+  }
+  .few h2 {
+    font-size: 20px;
+  }
+}
+/* The longest names need a full row on the smallest phones. */
+@media (max-width: 359px) {
+  .gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gallery li:nth-child(n) {
+    grid-column: auto !important;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gallery li {
+    animation: appear 0.6s var(--ease-enter) both;
+  }
+  .gallery li:nth-child(2) {
+    animation-delay: 60ms;
+  }
+  .gallery li:nth-child(3) {
+    animation-delay: 120ms;
+  }
+  .gallery li:nth-child(4) {
+    animation-delay: 180ms;
+  }
+  .gallery li:nth-child(5) {
+    animation-delay: 240ms;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery :is(li, a > div, h2, p) {
+    transition: none !important;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    translate: 0 26px;
+  }
+}

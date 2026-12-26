@@ -1,0 +1,112 @@
+/* Index page. */
+.catalogue {
+  padding-block: 96px;
+}
+.lead {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 6fr);
+  gap: 48px;
+  align-items: end;
+  margin-bottom: 44px;
+}
+.lead h2 {
+  font-size: clamp(25px, 2.5vw, 34px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+.lead p {
+  max-width: 34em;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #52647a;
+}
+.lead p + p {
+  margin-top: 14px;
+}
+.lead a {
+  font-weight: 600;
+  color: #0065a4;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+/* End of the expertise pages: request form, then the other expertises. */
+.request {
+  padding-block: 96px;
+  background: #e3f0fb;
+}
+.requestGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 64px;
+  align-items: start;
+}
+.requestText {
+  position: sticky;
+  top: 150px;
+}
+.requestText h2 {
+  font-size: clamp(25px, 2.5vw, 34px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+.requestText p {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #34506d;
+}
+.requestGrid :global(.inquiry-form) {
+  max-width: none;
+  border: 0;
+  background: #ffffff;
+}
+.others {
+  padding-block: 56px;
+  background: var(--deep);
+}
+.others h2 {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #ffffff;
+}
+.others ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 32px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.others a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 16px;
+  color: #d2e4f5;
+  transition: color 0.35s var(--ease);
+}
+.others a:hover,
+.others a[aria-current] {
+  color: var(--cyan);
+}
+.others a:focus-visible {
+  outline-color: #ffffff;
+}
+
+@media (max-width: 1000px) {
+  .lead,
+  .requestGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .catalogue,
+  .request {
+    padding-block: 64px;
+  }
+  .requestText {
+    position: static;
+  }
+}

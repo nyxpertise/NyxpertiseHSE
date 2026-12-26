@@ -1,0 +1,6 @@
+.card {
+  width: 100%;
+  min-width: 0;
+  padding-block: 22%;
+  box-shadow: 0 34px 70px -34px rgb(3 24 48 / 45%);
+}

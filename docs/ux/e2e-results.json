@@ -1,0 +1,323 @@
+{
+  "runs": [
+    {
+      "file": ".playwright/ux-e2e.json",
+      "stats": {
+        "startTime": "2026-12-14T03:32:01.252Z",
+        "duration": 307859.255,
+        "expected": 47,
+        "skipped": 3,
+        "unexpected": 2,
+        "flaky": 0
+      }
+    },
+    {
+      "file": ".playwright/ux-journeys-final.json",
+      "stats": {
+        "startTime": "2026-12-14T03:37:48.023Z",
+        "duration": 50764.447,
+        "expected": 14,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    {
+      "file": ".playwright/ux-layout-final.json",
+      "stats": {
+        "startTime": "2026-12-14T03:48:14.640Z",
+        "duration": 110478.587,
+        "expected": 6,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    }
+  ],
+  "uniqueFinalStatuses": {
+    "passed": 53,
+    "skipped": 3
+  },
+  "cases": [
+    {
+      "title": "all published routes, metadata, internal links, structured data and true 404s",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "all published routes, metadata, internal links, structured data and true 404s",
+      "project": "mobile-chromium",
+      "status": "skipped"
+    },
+    {
+      "title": "new templates fit all requested widths and pass axe checks",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "new templates fit all requested widths and pass axe checks",
+      "project": "mobile-chromium",
+      "status": "skipped"
+    },
+    {
+      "title": "services mega menu opens with keyboard, fits and returns focus on Escape",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "services mega menu opens with keyboard, fits and returns focus on Escape",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "FAQ search and contextual demo preserve input after failure and reset after success",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "FAQ search and contextual demo preserve input after failure and reset after success",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "renders an accessible static page and SEO metadata",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "renders an accessible static page and SEO metadata",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "serves metadata endpoints and a semantic 404",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "serves metadata endpoints and a semantic 404",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "header certification navigation works with keyboard and touch",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "header certification navigation works with keyboard and touch",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "header fits desktop, tablet and narrow phones",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "header fits desktop, tablet and narrow phones",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero asks service-specific questions and switches certification branches",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero asks service-specific questions and switches certification branches",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero preserves its content and offers an accessible three-step quote",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero preserves its content and offers an accessible three-step quote",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero form stays readable on tablet and narrow mobile screens",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero form stays readable on tablet and narrow mobile screens",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero sends the complete quote, preserves input on failure and confirms delivery",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero sends the complete quote, preserves input on failure and confirms delivery",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "new laboratory, product and solution templates keep the existing responsive design",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "new laboratory, product and solution templates keep the existing responsive design",
+      "project": "mobile-chromium",
+      "status": "skipped"
+    },
+    {
+      "title": "hero sends laboratory subservices and keeps LEGALNYX under compliance",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "hero sends laboratory subservices and keeps LEGALNYX under compliance",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "SMETA and unconfirmed certification remain outside the published offer",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "SMETA and unconfirmed certification remain outside the published offer",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "find and request conseil-accompagnement-iso/iso-9001",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "find and request conseil-accompagnement-iso/iso-9001",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "find and request expertise-laboratoires/accreditation-semac",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "find and request expertise-laboratoires/accreditation-semac",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "find and request formation-professionnelle/risques-professionnels",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "find and request formation-professionnelle/risques-professionnels",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "discover LEGALNYX and request a demonstration",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "discover LEGALNYX and request a demonstration",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "inline errors guide focus and remain accessible with reduced motion",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "inline errors guide focus and remain accessible with reduced motion",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "content page layouts stay accessible and fit the viewport",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "content page layouts stay accessible and fit the viewport",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "all registered public routes are available",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "all registered public routes are available",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "opens service and certification pages with their own metadata",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "opens service and certification pages with their own metadata",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "filters sectors and opens a sector",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "filters sectors and opens a sector",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "contact form handles delivery errors without a false success",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "contact form handles delivery errors without a false success",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "mobile menu, FAQ and contact links work",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "mobile menu, FAQ and contact links work",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "phone errors, loading, delivery feedback and footer keyboard navigation",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "phone errors, loading, delivery feedback and footer keyboard navigation",
+      "project": "mobile-chromium",
+      "status": "passed"
+    },
+    {
+      "title": "image-free templates, uncropped archive photograph and zoom reflow",
+      "project": "chromium",
+      "status": "passed"
+    },
+    {
+      "title": "image-free templates, uncropped archive photograph and zoom reflow",
+      "project": "mobile-chromium",
+      "status": "passed"
+    }
+  ]
+}

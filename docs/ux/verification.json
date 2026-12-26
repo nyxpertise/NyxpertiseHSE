@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-14",
+  "routes": 159,
+  "viewsBefore": 217,
+  "viewsAfter": 217,
+  "widths": [
+    320,
+    375,
+    390,
+    768,
+    1024,
+    1440,
+    1920
+  ],
+  "overflows": [],
+  "brokenImages": [],
+  "linksChecked": 26222,
+  "anchorsChecked": 875,
+  "metadataPreserved": 159,
+  "contractsPreserved": [
+    "src/lib/validations/inquiry.ts",
+    "src/app/api/contact/route.ts",
+    "src/app/api/devis/route.ts",
+    "src/app/api/demande-demo/route.ts",
+    "src/content/company.ts",
+    "src/content/articles.ts",
+    "src/content/certifications.ts"
+  ],
+  "businessFilesPreserved": 16,
+  "changed": [
+    "src/app/certifications/[slug]/page.tsx",
+    "src/app/globals.css",
+    "src/app/not-found.tsx",
+    "src/app/secteurs/[slug]/page.tsx",
+    "src/app/ux.css",
+    "src/components/forms/field-error.tsx",
+    "src/components/forms/inquiry-form.tsx",
+    "src/components/layout/site-footer.tsx",
+    "src/components/layout/site-header.module.css",
+    "src/components/layout/site-header.tsx",
+    "src/components/shared/page-hero.tsx",
+    "src/components/shared/service-card.tsx",
+    "src/config/navigation.config.ts",
+    "src/content/visuals.ts",
+    "src/features/home/components/hero-layout.module.css",
+    "src/features/home/components/hero-project-form.module.css",
+    "src/features/home/components/hero-project-form.tsx",
+    "src/features/home/components/home-page.tsx",
+    "src/features/services/components/offering-detail.tsx",
+    "src/features/services/components/service-detail.tsx",
+    "src/hooks/use-form-validation.ts"
+  ],
+  "performance": [
+    {
+      "route": "/",
+      "before": {
+        "lcp": 248,
+        "cls": 0,
+        "bytes": 343081,
+        "images": 64192
+      },
+      "after": {
+        "lcp": 180,
+        "cls": 0,
+        "bytes": 339210,
+        "images": 64192
+      }
+    },
+    {
+      "route": "/services/conseil-accompagnement-iso/iso-9001",
+      "before": {
+        "lcp": 144,
+        "cls": 0,
+        "bytes": 321150,
+        "images": 30418
+      },
+      "after": {
+        "lcp": 144,
+        "cls": 0,
+        "bytes": 316431,
+        "images": 21062
+      }
+    },
+    {
+      "route": "/services/expertise-laboratoires",
+      "before": {
+        "lcp": 140,
+        "cls": 0,
+        "bytes": 328086,
+        "images": 47178
+      },
+      "after": {
+        "lcp": 160,
+        "cls": 0,
+        "bytes": 290428,
+        "images": 5070
+      }
+    },
+    {
+      "route": "/contact",
+      "before": {
+        "lcp": 156,
+        "cls": 0,
+        "bytes": 301107,
+        "images": 30418
+      },
+      "after": {
+        "lcp": 104,
+        "cls": 0,
+        "bytes": 292485,
+        "images": 17410
+      }
+    }
+  ]
+}

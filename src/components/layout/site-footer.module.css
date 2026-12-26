@@ -1,0 +1,240 @@
+﻿.footer {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: radial-gradient(
+    ellipse at 45% 0,
+    #f8fcff 0,
+    #eef8fe 62%,
+    #eaf5fc 100%
+  );
+  color: #435b76;
+  border-top: 1px solid #edf5fa;
+}
+.footer::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  width: 150%;
+  height: 450px;
+  left: -20%;
+  bottom: -420px;
+  border: 1px solid #ffffffb3;
+  border-radius: 50%;
+  rotate: 12deg;
+  box-shadow: 0 -20px 65px #ffffff59;
+}
+.main {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1.1fr 1.35fr;
+  gap: clamp(24px, 3vw, 44px);
+  padding-block: 32px 24px;
+}
+.main > div {
+  min-width: 0;
+}
+.main h2,
+.services h2 {
+  color: #072650;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  margin-bottom: 12px;
+}
+.brand > a {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+}
+.brand img {
+  display: block;
+  width: 230px;
+  max-width: 100%;
+  height: auto;
+  margin: -10px 0 10px -4px;
+  mix-blend-mode: multiply;
+  filter: brightness(1.045);
+}
+.brand p {
+  font-size: 13px;
+  line-height: 1.65;
+  margin-bottom: 9px;
+}
+.tagline {
+  display: block;
+  font-size: 12px;
+  line-height: 1.6;
+  font-style: italic;
+  color: #183d65;
+}
+.main > div:not(.brand) > a:not(.quote) {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 27px;
+  padding-block: 3px;
+  color: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.main svg {
+  flex-shrink: 0;
+}
+.contact > p {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 4px;
+}
+.contact > p svg {
+  margin-top: 2px;
+}
+.contact > span {
+  display: block;
+  margin-top: 9px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.quote {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  min-height: 34px;
+  padding: 6px 16px;
+  margin-bottom: 3px;
+  border: 1px solid #e6f0f7;
+  border-radius: 7px;
+  background: white;
+  color: #072650;
+  font-size: 13px;
+  font-weight: 550;
+  line-height: 1.5;
+}
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px 24px;
+  padding-bottom: 20px;
+}
+.services h2 {
+  flex-basis: 100%;
+  margin-bottom: 4px;
+}
+.services a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding-block: 12px 18px;
+  color: #526b84;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.bottom > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+.bottom a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+}
+.country {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.country > span {
+  width: 5px;
+  height: 5px;
+  background: #00a8e0;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.footer a:hover {
+  color: #0073b9;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer .quote:hover {
+  background: #f8fcff;
+  text-decoration: none;
+}
+.footer a:focus-visible {
+  outline: 2px solid #0073b9;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+@media (max-width: 1000px) {
+  .main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 40px;
+  }
+  .bottom {
+    align-items: flex-start;
+  }
+}
+@media (max-width: 600px) {
+  .main {
+    gap: 26px 20px;
+    padding-top: 28px;
+  }
+  .brand,
+  .contact {
+    grid-column: 1 / -1;
+  }
+  .brand img {
+    width: 210px;
+  }
+  .main > div:not(.brand) > a:not(.quote) {
+    min-height: 36px;
+  }
+  .contact > p {
+    margin-top: 7px;
+  }
+  .services {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 20px;
+  }
+  .services h2 {
+    grid-column: 1 / -1;
+  }
+  .services a {
+    min-width: 0;
+    min-height: 44px;
+  }
+  .bottom {
+    gap: 12px;
+    padding-bottom: 22px;
+  }
+  .bottom > div {
+    gap: 0 18px;
+  }
+  .bottom a {
+    min-height: 44px;
+  }
+  .country {
+    flex-basis: 100%;
+    margin-top: 6px;
+  }
+}

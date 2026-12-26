@@ -1,0 +1,200 @@
+/* Documentation: what can be asked for, then the request itself. */
+.hero {
+  padding-block: 28px 150px;
+  background:
+    radial-gradient(40% 80% at 95% 0%, #ffffff 0%, transparent 70%),
+    linear-gradient(160deg, #f2f8fd, #d6ebfa);
+}
+.hero :global(.breadcrumbs) {
+  margin-bottom: 0;
+}
+.hero :global(.breadcrumbs) :is(a, span, svg) {
+  color: #35506b;
+}
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: center;
+  margin-top: 36px;
+}
+.kicker {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  color: #0065a4;
+}
+.heroGrid h1 {
+  margin-top: 20px;
+  font-size: clamp(28px, 3.4vw, 47px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+  color: var(--deep);
+}
+.lead {
+  max-width: 32em;
+  margin-top: 16px;
+  font-size: 17px;
+  line-height: 1.6;
+  text-wrap: pretty;
+  color: #33475c;
+}
+/* Three sheets of paper, slightly fanned out. */
+.sheets {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 0;
+  padding: 0 0 12px;
+  list-style: none;
+}
+.sheets li {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 250px;
+  margin-inline: -10px;
+  padding: 22px 20px;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 26px 44px -26px rgb(5 36 70 / 50%);
+  transition:
+    translate 0.5s var(--ease),
+    rotate 0.5s var(--ease);
+}
+.sheets li:nth-child(1) {
+  rotate: -7deg;
+  translate: 0 18px;
+}
+.sheets li:nth-child(2) {
+  z-index: 1;
+  rotate: 1deg;
+}
+.sheets li:nth-child(3) {
+  rotate: 8deg;
+  translate: 0 22px;
+}
+.sheets svg {
+  margin-bottom: 6px;
+  color: #0065a4;
+}
+.sheets strong {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--deep);
+}
+.sheets span {
+  font-size: 14px;
+  line-height: 1.45;
+  color: #43566b;
+}
+.sheets i {
+  display: block;
+  height: 6px;
+  border-radius: 6px;
+  background: #e8eff5;
+}
+.sheets i:first-of-type {
+  margin-top: auto;
+}
+.sheets i:last-of-type {
+  width: 60%;
+}
+@media (hover: hover) {
+  .sheets li:hover {
+    rotate: 0deg;
+    translate: 0 -10px;
+  }
+}
+.body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.8fr);
+  gap: 64px;
+  padding-bottom: 96px;
+}
+.form {
+  position: relative;
+  margin-top: -96px;
+}
+.form > :global(*) {
+  box-shadow: 0 30px 60px -38px rgb(5 36 70 / 50%);
+}
+.aside {
+  padding-top: 56px;
+}
+.aside h2 {
+  font-size: 23px;
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  color: var(--deep);
+}
+.aside p {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 1.65;
+  text-wrap: pretty;
+  color: #43566b;
+}
+.aside p + h2 {
+  margin-top: 40px;
+}
+.aside ul {
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.aside li a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0065a4;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+@media (max-width: 900px) {
+  .hero {
+    padding-bottom: 110px;
+  }
+  .heroGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+    margin-top: 24px;
+  }
+  .body {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    padding-bottom: 60px;
+  }
+  .form {
+    margin-top: -76px;
+  }
+  .aside {
+    padding-top: 48px;
+  }
+}
+@media (max-width: 600px) {
+  .sheets {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .sheets li:nth-child(n) {
+    min-height: 0;
+    margin: 0;
+    rotate: none;
+    translate: none;
+  }
+  .sheets i {
+    display: none;
+  }
+}

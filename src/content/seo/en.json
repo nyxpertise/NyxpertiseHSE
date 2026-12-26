@@ -1,0 +1,399 @@
+{
+  "/secteurs": {
+    "description": "Industry, food, construction, energy, logistics and services: see how NYXPERTISE HSE adapts its QHSE support to your sector in Morocco."
+  },
+  "/solutions/veille-reglementaire": {
+    "description": "HSE regulatory monitoring in Morocco: NYXPERTISE HSE helps you identify the applicable texts and structure your compliance approach."
+  },
+  "/actualites": {
+    "description": "Articles and practical insights from NYXPERTISE HSE on ISO projects, internal audits and the organisation of regulatory compliance."
+  },
+  "/ressources": {
+    "description": "Guides, FAQ, documentation and a directory of organisations: what you need to prepare your ISO, audit or compliance project in Morocco."
+  },
+  "/services/conseil-accompagnement-iso": {
+    "description": "ISO consulting and support in Morocco: gap analysis, documentation, audits and certification preparation for a useful management system."
+  },
+  "/services/conseil-accompagnement-iso/diagnostic-initial": {
+    "description": "ISO gap analysis in Morocco: see where your organisation stands against the target standard, identify the gaps and set your priorities."
+  },
+  "/services/conseil-accompagnement-iso/systeme-management": {
+    "description": "Management system implementation in Morocco: structure processes, responsibilities and documents around the way your company really works."
+  },
+  "/services/conseil-accompagnement-iso/management-risques": {
+    "description": "Risk and opportunity management in Morocco: identify what is at stake in your activities and build risk control into your decisions."
+  },
+  "/services/conseil-accompagnement-iso/preparation-certification": {
+    "description": "ISO certification preparation in Morocco: help your teams apply the requirements, get ready for the audit and deal with nonconformities."
+  },
+  "/services/conseil-accompagnement-iso/amelioration-continue": {
+    "description": "Continual improvement in Morocco: define useful indicators and keep your ISO management system alive well beyond the first audit."
+  },
+  "/services/conseil-accompagnement-iso/iso-14001": {
+    "description": "ISO 14001 support in Morocco: structure your environmental approach around your sites’ activities, impacts and means of control."
+  },
+  "/services/conseil-accompagnement-iso/iso-45001": {
+    "description": "ISO 45001 support in Morocco: build a health and safety system based on real work situations and the participation of your teams."
+  },
+  "/services/conseil-accompagnement-iso/iso-27001": {
+    "description": "ISO/IEC 27001 support in Morocco: define an information security system suited to your organisation’s data, uses and risks."
+  },
+  "/services/conseil-accompagnement-iso/iso-22000": {
+    "description": "ISO 22000 support in Morocco: connect food safety with your processes, hazard control and communication along the food chain."
+  },
+  "/services/conseil-accompagnement-iso/iso-50001": {
+    "description": "ISO 50001 support in Morocco: organise energy management around your uses, your available data and your improvement opportunities."
+  },
+  "/services/conseil-accompagnement-iso/iso-37001": {
+    "description": "ISO 37001 support in Morocco: structure an anti-bribery approach in proportion to your activities, relationships and risk exposure."
+  },
+  "/services/conseil-accompagnement-iso/iso-13485": {
+    "description": "ISO 13485 support in Morocco: adapt your quality system to medical device activities, traceability and control of your processes."
+  },
+  "/services/conseil-accompagnement-iso/cartographie-processus": {
+    "description": "Process mapping in Morocco: make visible the interactions, responsibilities and flows that connect your work to customer satisfaction."
+  },
+  "/services/conseil-accompagnement-iso/documentation": {
+    "description": "Management system documentation in Morocco: documents your teams can use, clear update rules and evidence that is easy to find."
+  },
+  "/services/conseil-accompagnement-iso/indicateurs-performance": {
+    "description": "Performance indicators in Morocco: choose measures that inform decisions and connect your objectives with the results of your processes."
+  },
+  "/services/conseil-accompagnement-iso/gestion-non-conformites": {
+    "description": "Nonconformity management in Morocco: analyse the causes, assign responsibilities and check that your corrective actions really work."
+  },
+  "/services/conseil-accompagnement-iso/iso-26001": {
+    "description": "CSR support in Morocco: build social responsibility into your decisions and stakeholder relationships, with the guidance of ISO 26001."
+  },
+  "/services/audit-certification": {
+    "description": "Internal, supplier, mock, HSE and QHSE audits in Morocco: assess your practices with a structured and operational view of your business."
+  },
+  "/services/audit-certification/audit-interne": {
+    "description": "ISO internal audit in Morocco: assess how your processes are applied and how effective they are against the standard and your objectives."
+  },
+  "/services/audit-certification/audit-fournisseur": {
+    "description": "Supplier audit in Morocco: assess the ability of your suppliers and subcontractors to meet the requirements set by your organisation."
+  },
+  "/services/audit-certification/audit-blanc": {
+    "description": "Mock audit in Morocco: put your organisation through its paces before the certification audit and identify what still needs work."
+  },
+  "/services/audit-certification/audit-hse": {
+    "description": "HSE and QHSE audit in Morocco: review your health and safety, environmental and quality practices through a consistent view of risk."
+  },
+  "/services/audit-certification/audit-securite-alimentaire": {
+    "description": "Food safety audit in Morocco: assess your practices on site and the management system that supports the safety of your products."
+  },
+  "/services/audit-certification/audit-conformite-reglementaire": {
+    "description": "Regulatory compliance audit in Morocco: review your activities against the applicable requirements, within a scope agreed together."
+  },
+  "/services/audit-certification/audit-seconde-partie": {
+    "description": "Second-party audit in Morocco: assess a partner against your own contractual and operational criteria, with clear expectations."
+  },
+  "/services/audit-certification/audit-diagnostic": {
+    "description": "Diagnostic audit in Morocco: get a focused status review before launching a management project or reorganising your current approach."
+  },
+  "/services/audit-certification/audit-performance": {
+    "description": "Performance audit in Morocco: put your objectives, indicators and management practices into perspective and find ways to improve."
+  },
+  "/services/audit-certification/audit-qhse-integre": {
+    "description": "Integrated QHSE audit in Morocco: review quality, environment, health and safety together, understand interfaces and avoid silos."
+  },
+  "/services/formation-professionnelle": {
+    "description": "ISO, QHSE, audit and food safety training in Morocco: open, in-company or tailor-made programmes that develop the skills of your teams."
+  },
+  "/services/formation-professionnelle/systemes-management-iso": {
+    "description": "ISO management system training in Morocco: understand the principles of ISO 9001, 14001, 45001 and 27001 and put them into practice."
+  },
+  "/services/formation-professionnelle/auditeur-interne": {
+    "description": "Internal auditor training in Morocco: learn to prepare, conduct and report on an audit based on processes and factual evidence."
+  },
+  "/services/formation-professionnelle/securite-alimentaire-haccp": {
+    "description": "HACCP and food safety training in Morocco: strengthen your teams’ skills in ISO 22000, HACCP and other food industry standards."
+  },
+  "/services/formation-professionnelle/prevention-risques-hse": {
+    "description": "HSE training in Morocco: raise your teams’ awareness of occupational risks, operational control and emergency situations."
+  },
+  "/services/formation-professionnelle/conformite-reglementaire": {
+    "description": "HSE regulatory compliance training in Morocco: learn to organise monitoring and compliance evaluation within your company."
+  },
+  "/services/formation-professionnelle/iso-9001": {
+    "description": "ISO 9001 training in Morocco: understand quality management and learn to connect its principles with the processes of your company."
+  },
+  "/services/formation-professionnelle/iso-14001": {
+    "description": "ISO 14001 training in Morocco: organise an environmental approach and learn to tell apart aspects, impacts and control actions."
+  },
+  "/services/formation-professionnelle/iso-45001": {
+    "description": "ISO 45001 training in Morocco: build the knowledge you need for a health and safety system rooted in real work situations."
+  },
+  "/services/formation-professionnelle/iso-22000": {
+    "description": "ISO 22000 training in Morocco: understand how a food safety management system is organised and how it relates to hazard control."
+  },
+  "/services/formation-professionnelle/iso-27001": {
+    "description": "ISO/IEC 27001 training in Morocco: learn the essentials of information security management, starting from your risks and scope."
+  },
+  "/services/formation-professionnelle/techniques-audit": {
+    "description": "Audit techniques training in Morocco: prepare interviews, gather factual evidence and write findings that rest on proof, not opinion."
+  },
+  "/services/formation-professionnelle/risques-professionnels": {
+    "description": "Occupational risk prevention training in Morocco: spot hazards at the workstation and build actions suited to what your teams do."
+  },
+  "/services/formation-professionnelle/risques-environnementaux": {
+    "description": "Environmental risk training in Morocco: analyse situations that could affect the environment and prepare to control them every day."
+  },
+  "/services/formation-professionnelle/securite-industrielle": {
+    "description": "Industrial safety training in Morocco: share a clear view of operating risks and of the links between equipment, work and organisation."
+  },
+  "/services/formation-professionnelle/ifs": {
+    "description": "IFS training in Morocco: identify the IFS standard that suits your business and understand how to organise your teams’ preparation."
+  },
+  "/services/formation-professionnelle/fssc-22000": {
+    "description": "FSSC 22000 training in Morocco: understand the scheme and its links with food safety management before building your programme."
+  },
+  "/services/formation-professionnelle/gestion-urgences": {
+    "description": "Emergency management training in Morocco: prepare the roles, alert channels and drills needed for a coordinated response."
+  },
+  "/services/formation-professionnelle/amelioration-continue": {
+    "description": "Continual improvement training in Morocco: turn an operational problem into a clear method: observe, analyse, act and track results."
+  },
+  "/services/formation-professionnelle/intra-entreprise": {
+    "description": "In-company training in Morocco: bring your teams together around cases from your own business and a programme built for your goals."
+  },
+  "/services/formation-professionnelle/sur-mesure": {
+    "description": "Tailor-made training in Morocco: a learning path based on the skills you want, the participants’ level and the situations they face."
+  },
+  "/services/formation-professionnelle/gestion-non-conformites": {
+    "description": "Nonconformity training in Morocco: practise describing a gap, analysing its causes and building a corrective action you can verify."
+  },
+  "/services/inspection-controle-reglementaire": {
+    "description": "Inspection and regulatory control in Morocco: a service in development to strengthen control over your equipment and facilities."
+  },
+  "/services/inspection-controle-reglementaire/equipements-travail": {
+    "description": "Work equipment and lifting appliances in Morocco: a planned area of inspection and verification, to be defined with you."
+  },
+  "/services/inspection-controle-reglementaire/installations-industrielles": {
+    "description": "Industrial facilities in Morocco: a planned area of technical control for installations and equipment that present specific risks."
+  },
+  "/services/inspection-controle-reglementaire/installations-electriques": {
+    "description": "Electrical installations in Morocco: a planned area of inspection, according to the applicable scope and authorisations."
+  },
+  "/services/inspection-controle-reglementaire/equipements-pression": {
+    "description": "Pressure equipment in Morocco: a planned area of inspection, subject to the necessary authorisations. Tell us what you need."
+  },
+  "/services/inspection-controle-reglementaire/equipements-securite": {
+    "description": "Safety equipment checks in Morocco: specify the equipment and functions concerned to review the skills and authorisations required."
+  },
+  "/services/inspection-controle-reglementaire/installations-a-risques": {
+    "description": "Inspection of high-risk facilities in Morocco: review your verification needs in light of your processes, risks and site constraints."
+  },
+  "/services/veille-reglementaire-conformite": {
+    "description": "Regulatory monitoring and compliance in Morocco: anticipate changes, keep your legal register and gain a clear view of your obligations."
+  },
+  "/services/veille-reglementaire-conformite/veille-hse": {
+    "description": "HSE regulatory monitoring in Morocco: organise the tracking of legal and regulatory changes that relate to your company’s activities."
+  },
+  "/services/veille-reglementaire-conformite/registre-exigences-legales": {
+    "description": "Legal requirements register in Morocco: identify and organise the applicable texts and obligations, according to your scope."
+  },
+  "/services/veille-reglementaire-conformite/evaluation-conformite": {
+    "description": "Compliance evaluation in Morocco: review your situation, identify the gaps and build a compliance plan with clear priorities."
+  },
+  "/services/veille-reglementaire-conformite/pilotage-digital": {
+    "description": "Digital compliance management in Morocco: make it easier to track your obligations and actions with solutions such as LEGANYX."
+  },
+  "/services/veille-reglementaire-conformite/suivi-reglementaire": {
+    "description": "Regulatory change tracking in Morocco: connect new texts with internal responsibilities and the actions your organisation must review."
+  },
+  "/services/veille-reglementaire-conformite/mise-en-conformite": {
+    "description": "Support with achieving compliance in Morocco: turn the gaps into a realistic action plan with priorities, owners and follow-up points."
+  },
+  "/services/expertise-laboratoires": {
+    "description": "Laboratory expertise in Morocco: support for technical competence, control of measurements and preparation for accreditation."
+  },
+  "/services/expertise-laboratoires/metrologie": {
+    "description": "Metrology and traceability in Morocco: control your measurements by connecting technical needs, references and calibration results."
+  },
+  "/services/expertise-laboratoires/gestion-equipements": {
+    "description": "Laboratory equipment management in Morocco: build tracking that shows fitness for use, maintenance and the checks required."
+  },
+  "/services/expertise-laboratoires/validation-methodes": {
+    "description": "Method validation in Morocco: define the performance characteristics to review and the data that show a method is fit for purpose."
+  },
+  "/services/expertise-laboratoires/comparaisons-interlaboratoires": {
+    "title": "Interlaboratory comparisons & proficiency testing in Morocco",
+    "description": "Interlaboratory comparisons in Morocco: structure your participation and use the results to assess the validity of your activities."
+  },
+  "/services/lean-management": {
+    "description": "Lean Management in Morocco: connect strategic direction with workflows to improve the organisation, reduce waste and manage performance."
+  },
+  "/services/lean-management/management-strategique": {
+    "description": "Strategic management in Morocco: connect your direction with operational priorities and build a roadmap that your teams understand."
+  },
+  "/services/lean-management/optimisation-processus": {
+    "description": "Process optimisation in Morocco: analyse flows, waiting times and rework to identify waste and simplify what matters to the customer."
+  },
+  "/services/certification-produits": {
+    "description": "Product certification support in Morocco: prepare the technical file and documents needed to apply to a competent certification body."
+  },
+  "/certifications/iso-9001": {
+    "description": "Prepare for ISO 9001 certification in Morocco: structure your processes and put customer satisfaction at the heart of your organisation."
+  },
+  "/certifications/iso-14001": {
+    "title": "ISO 14001 certification in Morocco — Environment",
+    "description": "Prepare for ISO 14001 certification in Morocco: build environmental issues into the management and daily practice of your activities."
+  },
+  "/certifications/iso-45001": {
+    "title": "ISO 45001 certification in Morocco — Health & safety",
+    "description": "Prepare for ISO 45001 certification in Morocco: develop prevention and involve your teams in controlling occupational risks."
+  },
+  "/certifications/iso-27001": {
+    "title": "ISO 27001 certification in Morocco — Information security",
+    "description": "Prepare for ISO/IEC 27001 certification in Morocco: protect information and control the risks linked to your data and systems."
+  },
+  "/certifications/iso-22000": {
+    "description": "Prepare for ISO 22000 certification in Morocco: structure your approach to hazard control and to the safety of your food products."
+  },
+  "/certifications/iso-50001": {
+    "description": "Prepare for ISO 50001 certification in Morocco: build energy performance into your organisation and your operational decisions."
+  },
+  "/certifications/iso-37001": {
+    "description": "Prepare for ISO 37001 certification in Morocco: structure an approach to preventing bribery risks that is suited to your context."
+  },
+  "/certifications/iso-13485": {
+    "description": "Prepare for ISO 13485 certification in Morocco: a quality management system suited to activities involving medical devices."
+  },
+  "/certifications/iso-22301": {
+    "title": "ISO 22301 certification in Morocco — Business continuity"
+  },
+  "/secteurs/industrie-metallurgie": {
+    "description": "QHSE for industry and metallurgy in Morocco: connect process control, risk prevention and the performance of your management systems."
+  },
+  "/secteurs/automobile": {
+    "description": "QHSE for the automotive industry in Morocco: structure your quality practices and supplier assessment in a demanding environment."
+  },
+  "/secteurs/agroalimentaire": {
+    "description": "QHSE for the food industry in Morocco: support for your teams and for the management systems that keep your food products safe."
+  },
+  "/secteurs/agriculture-elevage": {
+    "description": "QHSE for agriculture and livestock in Morocco: build quality, environmental and safety issues into your agricultural activities."
+  },
+  "/secteurs/transport-logistique": {
+    "description": "QHSE for transport and logistics in Morocco: develop reliable processes and control the risks linked to flows and operations."
+  },
+  "/secteurs/activites-portuaires": {
+    "description": "QHSE for port activities in Morocco: connect HSE requirements with the reality of operations and the coordination of everyone involved."
+  },
+  "/secteurs/btp-construction": {
+    "description": "QHSE for construction in Morocco: bring your quality, safety and environmental approaches to life right on the construction site."
+  },
+  "/secteurs/energie": {
+    "description": "QHSE for energy and technical facilities in Morocco: build energy issues and facility control into how you manage performance."
+  },
+  "/secteurs/chimie-pharmaceutique": {
+    "title": "Chemicals & pharmaceuticals — QHSE support in Morocco",
+    "description": "QHSE for the chemical and pharmaceutical industry in Morocco: management systems for activities where quality and prevention matter."
+  },
+  "/secteurs/dispositifs-medicaux": {
+    "description": "QHSE for medical devices in Morocco: structure your quality system around the specific features of your products and processes."
+  },
+  "/secteurs/services-tertiaire": {
+    "description": "QHSE for service companies in Morocco: make quality and information security useful tools for your teams and your customers."
+  },
+  "/secteurs/laboratoires-essais-etalonnage": {
+    "title": "Testing & calibration laboratories — QHSE in Morocco",
+    "description": "Testing and calibration laboratories in Morocco: connect staff, methods, equipment and records with the validity of your results."
+  },
+  "/secteurs/laboratoires-environnementaux": {
+    "description": "Environmental laboratories in Morocco: organise sampling, analysis and monitoring to control the conditions that influence results."
+  },
+  "/secteurs/organismes-techniques": {
+    "description": "Technical bodies in Morocco: structure responsibilities, competence and traceability, keeping consulting, testing and inspection separate."
+  },
+  "/secteurs/institutions-publiques": {
+    "description": "Public institutions in Morocco: structure your processes, track your obligations and organise the continuity of your activities."
+  },
+  "/actualites/preparer-demarche-certification-iso": {
+    "description": "ISO certification, where to start? The steps for defining your project, involving your teams and preparing your organisation for the audit."
+  },
+  "/actualites/audit-interne-outil-progres": {
+    "description": "Internal audit, beyond findings: a practical approach for understanding your processes, preparing the audit and guiding improvement."
+  },
+  "/actualites/organiser-veille-reglementaire-hse": {
+    "description": "HSE regulatory monitoring: scope, requirements register and action tracking, the key points for structuring your compliance approach."
+  },
+  "/notre-equipe": {
+    "description": "Meet the NYXPERTISE HSE team and bring in the right skills for your quality, prevention and regulatory compliance projects in Morocco."
+  },
+  "/certifications/ll-c-certification": {
+    "description": "Understand the difference between the consulting provided by NYXPERTISE HSE and the certification decisions made by LL-C Certification."
+  },
+  "/ressources/documents": {
+    "title": "Request ISO, audit or training documentation"
+  },
+  "/ressources/organismes-controle": {
+    "description": "Directory of control bodies in Morocco: authorities, agencies, laboratories, inspection bodies, federations and international standards."
+  },
+  "/plan-du-site": {
+    "description": "NYXPERTISE HSE site map: find every page about the firm, its services, ISO certifications, sectors, solutions and resources."
+  },
+  "/mentions-legales": {
+    "description": "Legal notice of the NYXPERTISE HSE website: publisher, contact details, content and illustrations, and how consulting differs from certification."
+  },
+  "/politique-confidentialite": {
+    "description": "NYXPERTISE HSE privacy policy: how the data you send through the contact and quote request forms is used, and how to reach us."
+  },
+  "/zones-intervention/casablanca": {
+    "title": "ISO consulting, audit and QHSE in Casablanca",
+    "description": "ISO and QHSE consulting in Casablanca: a project defined around your sites and the links between head office, production and support."
+  },
+  "/zones-intervention/rabat": {
+    "title": "ISO consulting, audit and QHSE in Rabat",
+    "description": "ISO and QHSE consulting in Rabat: an approach that starts from your service quality, your responsibilities and information security."
+  },
+  "/zones-intervention/tanger": {
+    "title": "ISO consulting, audit and QHSE in Tangier",
+    "description": "ISO and QHSE consulting in Tangier: client requirements, supplier control and coordination for automotive and logistics activities."
+  },
+  "/zones-intervention/kenitra": {
+    "title": "ISO consulting, audit and QHSE in Kenitra",
+    "description": "ISO and QHSE consulting in Kenitra: an assessment of your production practices, customer criteria and evidence before an audit."
+  },
+  "/zones-intervention/agadir": {
+    "title": "ISO consulting, audit and QHSE in Agadir",
+    "description": "ISO and QHSE consulting in Agadir: product flows, hazard control and team skills for your agricultural and food projects."
+  },
+  "/zones-intervention/marrakech": {
+    "title": "ISO consulting, audit and QHSE in Marrakesh",
+    "description": "ISO and QHSE consulting in Marrakesh: connect service quality, prevention and action tracking for service or construction activities."
+  },
+  "/zones-intervention/zones-industrielles": {
+    "title": "ISO and QHSE consulting for industrial areas in Morocco",
+    "description": "ISO and QHSE consulting for industrial areas in Morocco: separate the shared rules from the conditions specific to each of your sites."
+  },
+  "/": {
+    "description": "Consulting, auditing, training and regulatory compliance firm in Morocco. Pragmatic support for your management systems and your performance."
+  },
+  "/a-propos": {
+    "description": "Discover NYXPERTISE HSE, a consulting, auditing and training firm in Morocco. A technical, human and organisational approach to performance."
+  },
+  "/services": {
+    "description": "Discover NYXPERTISE HSE’s four areas of expertise and our regulatory monitoring service in Morocco. Approaches suited to the realities of your company."
+  },
+  "/certifications": {
+    "description": "ISO 9001, 14001, 45001, 27001, 22000, 50001, 37001 and 13485: find the right standard and prepare your project with NYXPERTISE HSE."
+  },
+  "/solutions": {
+    "description": "Discover LEGANYX, the solution presented by NYXPERTISE HSE to manage your regulatory compliance in Morocco, and request a demo."
+  },
+  "/solutions/leganyx": {
+    "description": "Centralise your regulatory requirements and structure the tracking of your obligations with LEGANYX, the solution presented by NYXPERTISE HSE."
+  },
+  "/zones-intervention": {
+    "description": "Based in Casablanca, NYXPERTISE HSE supports your projects in Morocco. Let’s discuss the arrangements that suit your sites."
+  },
+  "/contact": {
+    "description": "Contact Hassani Mohammed, director and auditor at NYXPERTISE HSE in Casablanca. ISO consulting, auditing, training and compliance in Morocco."
+  },
+  "/demande-devis": {
+    "description": "Tell NYXPERTISE HSE what you need and let’s build the right support in ISO consulting, auditing, training or regulatory compliance."
+  }
+}

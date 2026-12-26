@@ -1,0 +1,152 @@
+.mosaic {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: minmax(250px, auto);
+  grid-auto-flow: dense;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mosaic li {
+  display: grid;
+}
+.big {
+  grid-area: span 2 / span 2;
+}
+.tall {
+  grid-row: span 2;
+}
+.wide {
+  grid-column: span 2;
+}
+.mosaic a {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 32px;
+  overflow: hidden;
+  padding: 24px;
+  border-radius: 20px;
+}
+.mosaic svg {
+  align-self: flex-end;
+  transition: transform 0.45s var(--ease);
+}
+.mosaic h3 {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: inherit;
+}
+.mosaic p {
+  max-width: 30em;
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.mosaic .label {
+  margin-top: 12px;
+  font-weight: 600;
+}
+.big h3 {
+  font-size: 26px;
+}
+.blue a {
+  background: #0065a4;
+  color: #ffffff;
+}
+.deep a {
+  background: var(--deep);
+  color: #ffffff;
+}
+.pale a {
+  background: #dcebf8;
+  color: var(--deep);
+}
+.green a {
+  background: #e0eee0;
+  color: var(--deep);
+}
+.mosaic .withPhoto {
+  background: var(--deep);
+  color: #ffffff;
+}
+.withPhoto img {
+  z-index: -2;
+  object-fit: cover;
+  transition: scale 0.7s var(--ease);
+}
+/* Keeps the white text readable on any photo. */
+.withPhoto::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to top,
+    rgb(5 36 70 / 94%) 0%,
+    rgb(5 36 70 / 82%) 45%,
+    rgb(5 36 70 / 15%) 85%
+  );
+  content: '';
+}
+.withPhoto > svg {
+  box-sizing: content-box;
+  padding: 9px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--deep);
+}
+@media (hover: hover) {
+  .mosaic a:hover svg {
+    transform: translate(4px, -4px);
+  }
+  .withPhoto:hover img {
+    scale: 1.07;
+  }
+}
+@media (max-width: 1000px) {
+  .mosaic {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(220px, auto);
+  }
+  .big,
+  .tall {
+    grid-area: span 1 / span 2;
+  }
+}
+@media (max-width: 600px) {
+  .mosaic {
+    grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
+    gap: 12px;
+  }
+  .mosaic li {
+    grid-area: auto;
+  }
+  .mosaic a {
+    gap: 20px;
+    padding: 20px;
+  }
+  .mosaic .withPhoto {
+    min-height: 230px;
+  }
+  .big h3 {
+    font-size: 22px;
+  }
+}
+/* The two tall photos have room to stay bright above their text. */
+@media (min-width: 1001px) {
+  :is(.big, .tall) .withPhoto::after {
+    background: linear-gradient(
+      to top,
+      rgb(5 36 70 / 94%) 0,
+      rgb(5 36 70 / 84%) 130px,
+      rgb(5 36 70 / 0%) 300px
+    );
+  }
+}

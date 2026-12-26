@@ -1,0 +1,30 @@
+.card {
+  display: grid;
+  place-items: center;
+  padding: 11% 10%;
+  border-radius: 20px;
+  background: #ffffff;
+}
+/* Every measure follows the width, so the logo keeps its shape at any size. */
+.logo {
+  container-type: inline-size;
+  width: 100%;
+  max-width: 560px;
+}
+.row {
+  display: flex;
+  gap: 7cqw;
+  align-items: center;
+  justify-content: center;
+}
+.row svg {
+  flex: none;
+  width: 19cqw;
+}
+.row span {
+  font-size: 16cqw;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: #0f172a;
+}

@@ -1,0 +1,284 @@
+{
+  "before": [
+    {
+      "route": "/",
+      "run": 0,
+      "lcp": 180,
+      "cls": 0,
+      "domReady": 156.70000000298023,
+      "transferBytes": 343081,
+      "imageBytes": 64192
+    },
+    {
+      "route": "/",
+      "run": 1,
+      "lcp": 256,
+      "cls": 0,
+      "domReady": 49.100000001490116,
+      "transferBytes": 343081,
+      "imageBytes": 64192
+    },
+    {
+      "route": "/",
+      "run": 2,
+      "lcp": 248,
+      "cls": 0,
+      "domReady": 67.70000000298023,
+      "transferBytes": 343081,
+      "imageBytes": 64192
+    },
+    {
+      "route": "/services/conseil-accompagnement-iso/iso-9001",
+      "run": 0,
+      "lcp": 144,
+      "cls": 0,
+      "domReady": 59.899999998509884,
+      "transferBytes": 321150,
+      "imageBytes": 30418
+    },
+    {
+      "route": "/services/conseil-accompagnement-iso/iso-9001",
+      "run": 1,
+      "lcp": 124,
+      "cls": 0,
+      "domReady": 48.899999998509884,
+      "transferBytes": 321150,
+      "imageBytes": 30418
+    },
+    {
+      "route": "/services/conseil-accompagnement-iso/iso-9001",
+      "run": 2,
+      "lcp": 176,
+      "cls": 0,
+      "domReady": 65,
+      "transferBytes": 321150,
+      "imageBytes": 30418
+    },
+    {
+      "route": "/services/expertise-laboratoires",
+      "run": 0,
+      "lcp": 140,
+      "cls": 0,
+      "domReady": 46.600000001490116,
+      "transferBytes": 328127,
+      "imageBytes": 47178
+    },
+    {
+      "route": "/services/expertise-laboratoires",
+      "run": 1,
+      "lcp": 124,
+      "cls": 0,
+      "domReady": 50.19999999552965,
+      "transferBytes": 294752,
+      "imageBytes": 47178
+    },
+    {
+      "route": "/services/expertise-laboratoires",
+      "run": 2,
+      "lcp": 220,
+      "cls": 0,
+      "domReady": 68.60000000149012,
+      "transferBytes": 328086,
+      "imageBytes": 47178
+    },
+    {
+      "route": "/contact",
+      "run": 0,
+      "lcp": 132,
+      "cls": 0,
+      "domReady": 47.399999998509884,
+      "transferBytes": 301107,
+      "imageBytes": 30418
+    },
+    {
+      "route": "/contact",
+      "run": 1,
+      "lcp": 156,
+      "cls": 0,
+      "domReady": 58.899999998509884,
+      "transferBytes": 301107,
+      "imageBytes": 30418
+    },
+    {
+      "route": "/contact",
+      "run": 2,
+      "lcp": 228,
+      "cls": 0,
+      "domReady": 179.39999999850988,
+      "transferBytes": 301107,
+      "imageBytes": 30418
+    }
+  ],
+  "after": [
+    {
+      "route": "/",
+      "run": 0,
+      "lcp": 228,
+      "cls": 0,
+      "domReady": 101.29999999701977,
+      "transferBytes": 339210,
+      "imageBytes": 64192
+    },
+    {
+      "route": "/",
+      "run": 1,
+      "lcp": 156,
+      "cls": 0,
+      "domReady": 136.60000000149012,
+      "transferBytes": 339210,
+      "imageBytes": 64192
+    },
+    {
+      "route": "/",
+      "run": 2,
+      "lcp": 180,
+      "cls": 0,
+      "domReady": 56.5,
+      "transferBytes": 339210,
+      "imageBytes": 64192
+    },
+    {
+      "route": "/services/conseil-accompagnement-iso/iso-9001",
+      "run": 0,
+      "lcp": 164,
+      "cls": 0,
+      "domReady": 54.19999999552965,
+      "transferBytes": 316431,
+      "imageBytes": 21062
+    },
+    {
+      "route": "/services/conseil-accompagnement-iso/iso-9001",
+      "run": 1,
+      "lcp": 124,
+      "cls": 0,
+      "domReady": 60.20000000298023,
+      "transferBytes": 316431,
+      "imageBytes": 21062
+    },
+    {
+      "route": "/services/conseil-accompagnement-iso/iso-9001",
+      "run": 2,
+      "lcp": 144,
+      "cls": 0,
+      "domReady": 43.19999999552965,
+      "transferBytes": 316431,
+      "imageBytes": 21062
+    },
+    {
+      "route": "/services/expertise-laboratoires",
+      "run": 0,
+      "lcp": 164,
+      "cls": 0,
+      "domReady": 51.29999999701977,
+      "transferBytes": 290428,
+      "imageBytes": 5070
+    },
+    {
+      "route": "/services/expertise-laboratoires",
+      "run": 1,
+      "lcp": 160,
+      "cls": 0,
+      "domReady": 53,
+      "transferBytes": 290428,
+      "imageBytes": 5070
+    },
+    {
+      "route": "/services/expertise-laboratoires",
+      "run": 2,
+      "lcp": 116,
+      "cls": 0,
+      "domReady": 40.099999994039536,
+      "transferBytes": 290428,
+      "imageBytes": 5070
+    },
+    {
+      "route": "/contact",
+      "run": 0,
+      "lcp": 104,
+      "cls": 0,
+      "domReady": 49.30000000447035,
+      "transferBytes": 292485,
+      "imageBytes": 17410
+    },
+    {
+      "route": "/contact",
+      "run": 1,
+      "lcp": 132,
+      "cls": 0,
+      "domReady": 51,
+      "transferBytes": 292485,
+      "imageBytes": 17410
+    },
+    {
+      "route": "/contact",
+      "run": 2,
+      "lcp": 104,
+      "cls": 0,
+      "domReady": 48.69999999552965,
+      "transferBytes": 292485,
+      "imageBytes": 17410
+    }
+  ],
+  "medians": [
+    {
+      "route": "/",
+      "before": {
+        "lcp": 248,
+        "cls": 0,
+        "bytes": 343081,
+        "images": 64192
+      },
+      "after": {
+        "lcp": 180,
+        "cls": 0,
+        "bytes": 339210,
+        "images": 64192
+      }
+    },
+    {
+      "route": "/services/conseil-accompagnement-iso/iso-9001",
+      "before": {
+        "lcp": 144,
+        "cls": 0,
+        "bytes": 321150,
+        "images": 30418
+      },
+      "after": {
+        "lcp": 144,
+        "cls": 0,
+        "bytes": 316431,
+        "images": 21062
+      }
+    },
+    {
+      "route": "/services/expertise-laboratoires",
+      "before": {
+        "lcp": 140,
+        "cls": 0,
+        "bytes": 328086,
+        "images": 47178
+      },
+      "after": {
+        "lcp": 160,
+        "cls": 0,
+        "bytes": 290428,
+        "images": 5070
+      }
+    },
+    {
+      "route": "/contact",
+      "before": {
+        "lcp": 156,
+        "cls": 0,
+        "bytes": 301107,
+        "images": 30418
+      },
+      "after": {
+        "lcp": 104,
+        "cls": 0,
+        "bytes": 292485,
+        "images": 17410
+      }
+    }
+  ]
+}

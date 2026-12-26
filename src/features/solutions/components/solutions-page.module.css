@@ -1,0 +1,125 @@
+/* Solutions: the logo of the application is the hero. */
+.hero {
+  padding-top: 28px;
+  overflow: clip;
+  background: #ffffff;
+}
+.hero :global(.breadcrumbs) {
+  margin-bottom: 0;
+}
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 25em);
+  gap: 56px;
+  align-items: end;
+  padding-block: 36px 52px;
+}
+.intro h1 {
+  font-size: clamp(31px, 4.1vw, 58px);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.042em;
+  color: var(--deep);
+}
+.intro p {
+  margin-bottom: 24px;
+  font-size: 17px;
+  line-height: 1.6;
+  text-wrap: pretty;
+  color: #43566b;
+}
+/* The blue starts behind the logo, not above it. */
+.stage {
+  padding-bottom: 72px;
+  background: linear-gradient(#ffffff 130px, #0065a4 130px);
+}
+.logo {
+  padding-block: 96px;
+  box-shadow: 0 34px 70px -28px rgb(3 24 48 / 60%);
+}
+
+.paths {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 20px;
+  padding-block: 88px 104px;
+}
+.paths a {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 36px;
+  overflow: hidden;
+  padding: 36px;
+  border-radius: 20px;
+}
+.paths h2 {
+  font-size: clamp(24px, 2.3vw, 32px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.032em;
+  color: inherit;
+}
+.paths p {
+  max-width: 33em;
+  margin: 14px 0 20px;
+  font-size: 16px;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.paths span {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+.paths span svg {
+  transition: translate 0.45s var(--ease);
+}
+.product > svg {
+  align-self: flex-end;
+  width: 96px;
+}
+.product {
+  background: #dcebf8;
+  color: var(--deep);
+}
+.demo {
+  background: #0f172a;
+  color: #ffffff;
+}
+.demo p {
+  color: #d5deea;
+}
+@media (hover: hover) {
+  .paths a:hover span svg {
+    translate: 4px -4px;
+  }
+}
+@media (max-width: 1000px) {
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    padding-block: 28px 40px;
+  }
+  .stage {
+    background: linear-gradient(#ffffff 80px, #0065a4 80px);
+  }
+  .paths {
+    grid-template-columns: minmax(0, 1fr);
+    padding-block: 56px 64px;
+  }
+}
+@media (max-width: 700px) {
+  .stage {
+    background: linear-gradient(#ffffff 60px, #0065a4 60px);
+  }
+  .logo {
+    padding-block: 60px;
+  }
+  .paths a {
+    gap: 28px;
+    padding: 26px 22px;
+  }
+}

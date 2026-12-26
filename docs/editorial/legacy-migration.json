@@ -1,0 +1,1652 @@
+[
+  {
+    "url": "https://expertisehse.com/",
+    "finalUrl": null,
+    "http": null,
+    "title": null,
+    "target": null,
+    "classification": "Domaine inaccessible",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": "fetch failed"
+  },
+  {
+    "url": "http://expertisehse.com/",
+    "finalUrl": null,
+    "http": null,
+    "title": null,
+    "target": null,
+    "classification": "Domaine inaccessible",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": "fetch failed"
+  },
+  {
+    "url": "http://nyxpertisehse.com/",
+    "finalUrl": "http://nyxpertisehse.com/",
+    "http": 200,
+    "title": "NYXPERTISE HSE | Organisme de Certification ISO au Maroc - NYXPERTISE",
+    "target": "/",
+    "classification": "Accueil / variante HTTP",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/",
+    "finalUrl": "https://nyxpertisehse.com/",
+    "http": 200,
+    "title": "NYXPERTISE HSE | Organisme de Certification ISO au Maroc - NYXPERTISE",
+    "target": "/",
+    "classification": "Accueil / variante HTTP",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/robots.txt",
+    "finalUrl": "https://nyxpertisehse.com/robots.txt",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte robots",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/wp-sitemap.xml",
+    "finalUrl": "https://nyxpertisehse.com/sitemap_index.xml/",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte : HTML au lieu de XML/JSON",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/sitemap_index.xml",
+    "finalUrl": "https://nyxpertisehse.com/sitemap_index.xml/",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte : HTML au lieu de XML/JSON",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/wp-json/wp/v2/pages?per_page=100&page=1&_fields=id,link,slug,title,content,excerpt,date,modified,author",
+    "finalUrl": "https://nyxpertisehse.com/?per_page=100&_fields=id%2Clink%2Cslug%2Ctitle%2Ccontent%2Cexcerpt%2Cdate%2Cmodified%2Cauthor",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte : HTML au lieu de XML/JSON",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/wp-json/wp/v2/posts?per_page=100&page=1&_fields=id,link,slug,title,content,excerpt,date,modified,author",
+    "finalUrl": "https://nyxpertisehse.com/?per_page=100&_fields=id%2Clink%2Cslug%2Ctitle%2Ccontent%2Cexcerpt%2Cdate%2Cmodified%2Cauthor",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte : HTML au lieu de XML/JSON",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?feed=comments-rss2",
+    "finalUrl": "https://nyxpertisehse.com/?feed=comments-rss2",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?feed=rss2",
+    "finalUrl": "https://nyxpertisehse.com/?feed=rss2",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/3905",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/3905",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/xmlrpc.php?rsd",
+    "finalUrl": "https://nyxpertisehse.com/xmlrpc.php?rsd",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=5080",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5080",
+    "http": 200,
+    "title": "Certification ISO Marquage CE - NYXPERTISE",
+    "target": "/certifications",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=5352",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5352",
+    "http": 200,
+    "title": "Certification ISO 9001 Maroc Management de la Qualité avec LL‑C - NYXPERTISE",
+    "target": "/certifications/iso-9001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=5374",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5374",
+    "http": 200,
+    "title": "Certification ISO 45001 Maroc Santé et Sécurité au Travail (SST) - NYXPERTISE",
+    "target": "/certifications/iso-45001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=5420",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5420",
+    "http": 200,
+    "title": "Certification ISO 14001 Maroc Management Environnemental et Loi 11‑03 - NYXPERTISE",
+    "target": "/certifications/iso-14001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=6083",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=6083",
+    "http": 200,
+    "title": "Certification ISO 13485 au Maroc – LL-C Certification - NYXPERTISE",
+    "target": "/certifications/iso-13485",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=6007",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=6007",
+    "http": 200,
+    "title": "certification ISO 37301 – Compliance Management System - NYXPERTISE",
+    "target": "/services/conseil-accompagnement-iso/iso-37301",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=5785",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5785",
+    "http": 200,
+    "title": "Contactez‑nous - NYXPERTISE",
+    "target": "/contact",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=4226",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=4226",
+    "http": 200,
+    "title": "FORMATION ET Qualification - NYXPERTISE",
+    "target": "/services/formation-professionnelle",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=4573",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=4573",
+    "http": 200,
+    "title": "Veille légale et réglementaire HSE au Maroc - NYXPERTISE",
+    "target": "/services/veille-reglementaire-conformite",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?cat=1",
+    "finalUrl": "https://nyxpertisehse.com/?cat=1",
+    "http": 200,
+    "title": "Archives des Actualités - NYXPERTISE",
+    "target": "/actualites",
+    "classification": "Archive / regroupement",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=6003",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=6003",
+    "http": 200,
+    "title": "Conditions de retour – NYXPERTISE HSE (llc certification maroc ) - NYXPERTISE",
+    "target": "/mentions-legales",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?page_id=3904",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=3904",
+    "http": 200,
+    "title": "Privacy Policy / Politique de Confidentialité – NYXPERTISE HSE LLC CERTIFICATION - NYXPERTISE",
+    "target": "/politique-confidentialite",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/nyx-trainig/",
+    "finalUrl": "https://nyxpertisehse.com/nyx-trainig/",
+    "http": 200,
+    "title": "NYXPERTISE HSE | Organisme de Certification ISO au Maroc - NYXPERTISE",
+    "target": null,
+    "classification": "Accueil dupliqué / soft 404",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": "Réponse 200 ne prouvant pas une page métier."
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5080",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5080",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5080&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5080&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5080",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5080",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5080",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5080",
+    "http": 200,
+    "title": "Certification ISO Marquage CE - NYXPERTISE",
+    "target": "/certifications",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5352",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5352",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=5352",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5352",
+    "http": 200,
+    "title": "Certification ISO 9001 Maroc Management de la Qualité avec LL‑C - NYXPERTISE",
+    "target": "/certifications/iso-9001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5352&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5352&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5352",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5352",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5352",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5352",
+    "http": 200,
+    "title": "Certification ISO 9001 Maroc Management de la Qualité avec LL‑C - NYXPERTISE",
+    "target": "/certifications/iso-9001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5374",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5374",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5374&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5374&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5374",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5374",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5374",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5374",
+    "http": 200,
+    "title": "Certification ISO 45001 Maroc Santé et Sécurité au Travail (SST) - NYXPERTISE",
+    "target": "/certifications/iso-45001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5420",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5420",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5420&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5420&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5420",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5420",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5420",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5420",
+    "http": 200,
+    "title": "Certification ISO 14001 Maroc Management Environnemental et Loi 11‑03 - NYXPERTISE",
+    "target": "/certifications/iso-14001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6083",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6083",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6083&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6083&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6083",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6083",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=6083",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=6083",
+    "http": 200,
+    "title": "Certification ISO 13485 au Maroc – LL-C Certification - NYXPERTISE",
+    "target": "/certifications/iso-13485",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6007&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6007&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6007",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6007",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=6007",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=6007",
+    "http": 200,
+    "title": "certification ISO 37301 – Compliance Management System - NYXPERTISE",
+    "target": "/services/conseil-accompagnement-iso/iso-37301",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6007",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6007",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=6007",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=6007",
+    "http": 200,
+    "title": "certification ISO 37301 – Compliance Management System - NYXPERTISE",
+    "target": "/services/conseil-accompagnement-iso/iso-37301",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5785",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5785",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5785&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5785&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5785",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5785",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5785",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=5785",
+    "http": 200,
+    "title": "Contactez‑nous - NYXPERTISE",
+    "target": "/contact",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/%3Ca%20href=%22tel:+212600604286%22%3E%F0%9F%93%9E%20Appelez%E2%80%91nous%20maintenant%3C/a%3E",
+    "finalUrl": "https://nyxpertisehse.com/%3Ca%20href=%22tel:+212600604286%22%3E%F0%9F%93%9E%20Appelez%E2%80%91nous%20maintenant%3C/a%3E/",
+    "http": 200,
+    "title": "NYXPERTISE HSE | Organisme de Certification ISO au Maroc - NYXPERTISE",
+    "target": null,
+    "classification": "Accueil dupliqué / soft 404",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": "Réponse 200 ne prouvant pas une page métier."
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4226&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4226&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4226",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4226",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/4226",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/4226",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=4226",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=4226",
+    "http": 200,
+    "title": "FORMATION ET Qualification - NYXPERTISE",
+    "target": "/services/formation-professionnelle",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/colibri-4510/?customize_changeset_uuid=6c727aeb-573b-4e2b-92ec-b4ce38eb031e",
+    "finalUrl": "https://nyxpertisehse.com/colibri-4510/?customize_changeset_uuid=6c727aeb-573b-4e2b-92ec-b4ce38eb031e",
+    "http": 500,
+    "title": null,
+    "target": null,
+    "classification": "Inaccessible / erreur publique",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4573&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4573&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4573",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4573",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/4573",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/4573",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=4573",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=4573",
+    "http": 200,
+    "title": "Veille légale et réglementaire HSE au Maroc - NYXPERTISE",
+    "target": "/services/veille-reglementaire-conformite",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/categories/1",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/categories/1",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?feed=rss2&cat=1",
+    "finalUrl": "https://nyxpertisehse.com/?feed=rss2&cat=1",
+    "http": 200,
+    "title": null,
+    "target": "/actualites",
+    "classification": "Archive / regroupement",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?author=1",
+    "finalUrl": "https://nyxpertisehse.com/?author=1",
+    "http": 403,
+    "title": null,
+    "target": null,
+    "classification": "Archive auteur inaccessible",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5918",
+    "finalUrl": "https://nyxpertisehse.com/?p=5918",
+    "http": 200,
+    "title": "Révolution silencieuse : Ce que la norme ISO 19011:2026 change pour l’audit des systèmes de management - NYXPERTISE",
+    "target": "/actualites",
+    "classification": "Article, reprise en brouillon",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?m=20260611",
+    "finalUrl": "https://nyxpertisehse.com/?m=20260611",
+    "http": 200,
+    "title": "juin 2026 - NYXPERTISE",
+    "target": "/actualites",
+    "classification": "Archive / regroupement",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?m=20260607",
+    "finalUrl": "https://nyxpertisehse.com/?m=20260607",
+    "http": 200,
+    "title": "juin 2026 - NYXPERTISE",
+    "target": "/actualites",
+    "classification": "Archive / regroupement",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5921",
+    "finalUrl": "https://nyxpertisehse.com/?p=5921",
+    "http": 200,
+    "title": "Révolution silencieuse : Ce que la norme ISO 19011:2026 change pour l’audit des systèmes de management - NYXPERTISE",
+    "target": "/actualites",
+    "classification": "Article, reprise en brouillon",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5824",
+    "finalUrl": "https://nyxpertisehse.com/?p=5824",
+    "http": 200,
+    "title": "ISO 37301 : La conformité au cœur de la compétitivité des entreprises marocaines - NYXPERTISE",
+    "target": "/actualites",
+    "classification": "Article, reprise en brouillon",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6003",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6003",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6003",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6003",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6003&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6003&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=6003",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=6003",
+    "http": 200,
+    "title": "Conditions de retour – NYXPERTISE HSE (llc certification maroc ) - NYXPERTISE",
+    "target": "/mentions-legales",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D3904",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D3904",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D3904&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D3904&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/3904",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/3904",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=3904",
+    "finalUrl": "https://nyxpertisehse.com/?page_id=3904",
+    "http": 200,
+    "title": "Privacy Policy / Politique de Confidentialité – NYXPERTISE HSE LLC CERTIFICATION - NYXPERTISE",
+    "target": "/politique-confidentialite",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?feed=comments-rss2",
+    "finalUrl": "http://nyxpertisehse.com/?feed=comments-rss2",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?feed=rss2",
+    "finalUrl": "http://nyxpertisehse.com/?feed=rss2",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5352&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5352&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5352",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5352",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/xmlrpc.php?rsd",
+    "finalUrl": "http://nyxpertisehse.com/xmlrpc.php?rsd",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5352",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5352",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=5352",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5352",
+    "http": 200,
+    "title": "Certification ISO 9001 Maroc Management de la Qualité avec LL‑C - NYXPERTISE",
+    "target": "/certifications/iso-9001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=5080",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5080",
+    "http": 200,
+    "title": "Certification ISO Marquage CE - NYXPERTISE",
+    "target": "/certifications",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=5420",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5420",
+    "http": 200,
+    "title": "Certification ISO 14001 Maroc Management Environnemental et Loi 11‑03 - NYXPERTISE",
+    "target": "/certifications/iso-14001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=5374",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5374",
+    "http": 200,
+    "title": "Certification ISO 45001 Maroc Santé et Sécurité au Travail (SST) - NYXPERTISE",
+    "target": "/certifications/iso-45001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=6083",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=6083",
+    "http": 200,
+    "title": "Certification ISO 13485 au Maroc – LL-C Certification - NYXPERTISE",
+    "target": "/certifications/iso-13485",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=4573",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=4573",
+    "http": 200,
+    "title": "Veille légale et réglementaire HSE au Maroc - NYXPERTISE",
+    "target": "/services/veille-reglementaire-conformite",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=4226",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=4226",
+    "http": 200,
+    "title": "FORMATION ET Qualification - NYXPERTISE",
+    "target": "/services/formation-professionnelle",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=5785",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5785",
+    "http": 200,
+    "title": "Contactez‑nous - NYXPERTISE",
+    "target": "/contact",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?page_id=6003",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=6003",
+    "http": 200,
+    "title": "Conditions de retour – NYXPERTISE HSE (llc certification maroc ) - NYXPERTISE",
+    "target": "/mentions-legales",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6007",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6007",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6007&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6007&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6007",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6007",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=6007",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=6007",
+    "http": 200,
+    "title": "certification ISO 37301 – Compliance Management System - NYXPERTISE",
+    "target": "/services/conseil-accompagnement-iso/iso-37301",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/%3Ca%20href=%22tel:+212600604286%22%3E%F0%9F%93%9E%20Appelez%E2%80%91nous%20maintenant%3C/a%3E/",
+    "finalUrl": "https://nyxpertisehse.com/%3Ca%20href=%22tel:+212600604286%22%3E%F0%9F%93%9E%20Appelez%E2%80%91nous%20maintenant%3C/a%3E/",
+    "http": 200,
+    "title": "NYXPERTISE HSE | Organisme de Certification ISO au Maroc - NYXPERTISE",
+    "target": null,
+    "classification": "Accueil dupliqué / soft 404",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": "Réponse 200 ne prouvant pas une page métier."
+  },
+  {
+    "url": "https://nyxpertisehse.com/?feed=rss2&p=5918",
+    "finalUrl": "https://nyxpertisehse.com/?feed=rss2&p=5918",
+    "http": 200,
+    "title": null,
+    "target": "/actualites",
+    "classification": "Article, reprise en brouillon",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/posts/5918",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/posts/5918",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5918&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5918&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5918",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5918",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?feed=rss2&p=5921",
+    "finalUrl": "https://nyxpertisehse.com/?feed=rss2&p=5921",
+    "http": 200,
+    "title": null,
+    "target": "/actualites",
+    "classification": "Article, reprise en brouillon",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5921",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5921",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5921&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5921&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/posts/5921",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/posts/5921",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?feed=rss2&p=5824",
+    "finalUrl": "https://nyxpertisehse.com/?feed=rss2&p=5824",
+    "http": 200,
+    "title": null,
+    "target": "/actualites",
+    "classification": "Article, reprise en brouillon",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5824",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5824",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5824&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5824&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/posts/5824",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/posts/5824",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?p=5693",
+    "finalUrl": "https://nyxpertisehse.com/?p=5693",
+    "http": 200,
+    "title": "Visite terrain en zone franche de Tanger et au port de Tanger Med - NYXPERTISE",
+    "target": "/actualites",
+    "classification": "Article, reprise en brouillon",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/3905",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/3905",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5080",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5080",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5080&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5080&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5080",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5080",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=5080",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5080",
+    "http": 200,
+    "title": "Certification ISO Marquage CE - NYXPERTISE",
+    "target": "/certifications",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5420",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5420",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5420&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5420&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5420",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5420",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=5420",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5420",
+    "http": 200,
+    "title": "Certification ISO 14001 Maroc Management Environnemental et Loi 11‑03 - NYXPERTISE",
+    "target": "/certifications/iso-14001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5374",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5374",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5374&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5374&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5374",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5374",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=5374",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5374",
+    "http": 200,
+    "title": "Certification ISO 45001 Maroc Santé et Sécurité au Travail (SST) - NYXPERTISE",
+    "target": "/certifications/iso-45001",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6083&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6083&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6083",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6083",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6083",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6083",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=6083",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=6083",
+    "http": 200,
+    "title": "Certification ISO 13485 au Maroc – LL-C Certification - NYXPERTISE",
+    "target": "/certifications/iso-13485",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4573",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4573",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4573&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4573&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/4573",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/4573",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=4573",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=4573",
+    "http": 200,
+    "title": "Veille légale et réglementaire HSE au Maroc - NYXPERTISE",
+    "target": "/services/veille-reglementaire-conformite",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4226",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4226",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4226&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D4226&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/4226",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/4226",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=4226",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=4226",
+    "http": 200,
+    "title": "FORMATION ET Qualification - NYXPERTISE",
+    "target": "/services/formation-professionnelle",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5785",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5785",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5785&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D5785&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5785",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/5785",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=5785",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=5785",
+    "http": 200,
+    "title": "Contactez‑nous - NYXPERTISE",
+    "target": "/contact",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/%3Ca%20href=%22tel:+212600604286%22%3E%F0%9F%93%9E%20Appelez%E2%80%91nous%20maintenant%3C/a%3E",
+    "finalUrl": "http://nyxpertisehse.com/%3Ca%20href=%22tel:+212600604286%22%3E%F0%9F%93%9E%20Appelez%E2%80%91nous%20maintenant%3C/a%3E/",
+    "http": 200,
+    "title": "NYXPERTISE HSE | Organisme de Certification ISO au Maroc - NYXPERTISE",
+    "target": null,
+    "classification": "Accueil dupliqué / soft 404",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": "Réponse 200 ne prouvant pas une page métier."
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6003&format=xml",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6003&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6003",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=http%3A%2F%2Fnyxpertisehse.com%2F%3Fpage_id%3D6003",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6003",
+    "finalUrl": "http://nyxpertisehse.com/index.php?rest_route=/wp/v2/pages/6003",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/?p=6003",
+    "finalUrl": "http://nyxpertisehse.com/?page_id=6003",
+    "http": 200,
+    "title": "Conditions de retour – NYXPERTISE HSE (llc certification maroc ) - NYXPERTISE",
+    "target": "/mentions-legales",
+    "classification": "Page métier / alias",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5693",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5693",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?feed=rss2&p=5693",
+    "finalUrl": "https://nyxpertisehse.com/?feed=rss2&p=5693",
+    "http": 200,
+    "title": null,
+    "target": "/actualites",
+    "classification": "Article, reprise en brouillon",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/posts/5693",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=/wp/v2/posts/5693",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5693&format=xml",
+    "finalUrl": "https://nyxpertisehse.com/index.php?rest_route=%2Foembed%2F1.0%2Fembed&url=https%3A%2F%2Fnyxpertisehse.com%2F%3Fp%3D5693&format=xml",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Lien technique ou anomalie à examiner",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/?m=20260606",
+    "finalUrl": "https://nyxpertisehse.com/?m=20260606",
+    "http": 200,
+    "title": "juin 2026 - NYXPERTISE",
+    "target": "/actualites",
+    "classification": "Archive / regroupement",
+    "action": "Recommandation seulement ; aucune redirection appliquée",
+    "limitation": ""
+  },
+  {
+    "url": "http://nyxpertisehse.com/%3Ca%20href=%22tel:+212600604286%22%3E%F0%9F%93%9E%20Appelez%E2%80%91nous%20maintenant%3C/a%3E/",
+    "finalUrl": "http://nyxpertisehse.com/%3Ca%20href=%22tel:+212600604286%22%3E%F0%9F%93%9E%20Appelez%E2%80%91nous%20maintenant%3C/a%3E/",
+    "http": 200,
+    "title": "NYXPERTISE HSE | Organisme de Certification ISO au Maroc - NYXPERTISE",
+    "target": null,
+    "classification": "Accueil dupliqué / soft 404",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": "Réponse 200 ne prouvant pas une page métier."
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php/sitemap.xml",
+    "finalUrl": "https://nyxpertisehse.com/sitemap.xml/",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte : HTML au lieu de XML/JSON",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php/wp-sitemap.xml",
+    "finalUrl": "https://nyxpertisehse.com/wp-sitemap.xml/",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte : HTML au lieu de XML/JSON",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php/feed/",
+    "finalUrl": "https://nyxpertisehse.com/feed/",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte : HTML au lieu de XML/JSON",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  },
+  {
+    "url": "https://nyxpertisehse.com/index.php/wp-json/wp/v2/posts?per_page=100",
+    "finalUrl": "https://nyxpertisehse.com/wp-json/wp/v2/posts/?per_page=100",
+    "http": 200,
+    "title": null,
+    "target": null,
+    "classification": "Découverte : HTML au lieu de XML/JSON",
+    "action": "Aucune migration automatique : page métier non établie ou endpoint technique.",
+    "limitation": ""
+  }
+]

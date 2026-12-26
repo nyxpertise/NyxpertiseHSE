@@ -1,0 +1,58 @@
+.guide section {
+  margin-top: 56px;
+}
+.guide h2 {
+  font-size: clamp(23px, 2.3vw, 29px);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.guide p,
+.guide ul {
+  font-size: 15px;
+  line-height: 1.75;
+  text-wrap: pretty;
+}
+.guide ul {
+  margin-bottom: 20px;
+  list-style: disc;
+}
+.guide li + li {
+  margin-top: 4px;
+}
+.guide strong {
+  font-weight: 600;
+  color: var(--deep);
+}
+.guide ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.guide ol li {
+  position: relative;
+  padding: 0 0 22px 56px;
+  counter-increment: step;
+}
+.guide ol li::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e3f0fb;
+  font-weight: 600;
+  color: #0065a4;
+}
+.guide ol h3 {
+  margin: 0 0 6px;
+  padding-top: 5px;
+  font-size: 18px;
+}
+.guide ol p {
+  margin-bottom: 0;
+}

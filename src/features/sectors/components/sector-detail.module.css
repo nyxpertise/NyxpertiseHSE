@@ -1,0 +1,545 @@
+/* Sector page: a full-width photograph, then one sober section per topic. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  min-height: 600px;
+  overflow: clip;
+  background: var(--deep);
+}
+.hero > img {
+  z-index: -2;
+  object-fit: cover;
+}
+.hero::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(rgb(3 24 48 / 62%), rgb(3 24 48 / 0%) 130px),
+    linear-gradient(
+      to right,
+      rgb(3 24 48 / 94%) 0%,
+      rgb(3 24 48 / 84%) 38%,
+      rgb(3 24 48 / 12%) 74%,
+      rgb(3 24 48 / 0%)
+    );
+  content: '';
+}
+.heroText {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+  padding-block: 28px 132px;
+  color: #ffffff;
+}
+.heroText :global(.breadcrumbs) {
+  margin-bottom: 0;
+}
+.heroText :global(.breadcrumbs) :is(a, span, svg) {
+  color: #ffffff;
+}
+.heroText h1 {
+  max-width: 12em;
+  font-size: clamp(32px, 4.5vw, 64px);
+  font-weight: 600;
+  line-height: 1.03;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+  color: #ffffff;
+}
+.heroText p {
+  max-width: 30em;
+  margin: 20px 0 30px;
+  font-size: 18px;
+  line-height: 1.55;
+  text-wrap: pretty;
+  color: #ffffff;
+}
+
+/* The priorities step over the edge of the photograph. */
+.needs {
+  position: relative;
+  margin-top: -76px;
+}
+.needs > div {
+  padding: 30px 36px 36px;
+  border-radius: 18px;
+  background: #0065a4;
+  color: #ffffff;
+}
+.needs h2 {
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+}
+.needs ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.needs li {
+  padding-inline: 28px;
+  border-left: 1px solid rgb(255 255 255 / 40%);
+  font-size: clamp(19px, 1.8vw, 25px);
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.needs li:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.context {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  gap: 64px;
+  align-items: start;
+  padding-block: 96px;
+}
+.context h2,
+.standards h2,
+.expertises h2,
+.help h2,
+.request h2,
+.more h2 {
+  font-size: clamp(25px, 2.5vw, 34px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.context p {
+  margin-top: 18px;
+  font-size: 18px;
+  line-height: 1.6;
+  text-wrap: pretty;
+  color: #34506d;
+}
+.risks {
+  padding: 36px 40px 40px;
+  border-radius: 18px;
+  background: #e8f2fb;
+}
+.risks h2 {
+  font-size: 22px;
+}
+.risks h3 {
+  margin-top: 28px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--deep);
+}
+.risks p {
+  margin-top: 10px;
+  font-size: 16px;
+  color: var(--deep);
+}
+.archive {
+  margin-bottom: 96px;
+}
+.archive figure {
+  width: fit-content;
+  margin: 0;
+}
+.archive img {
+  width: 100%;
+  max-width: 860px;
+  height: auto;
+}
+
+.standards {
+  padding-block: 88px;
+  background: #dcebf8;
+}
+.closest {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.closest li,
+.others li {
+  display: grid;
+}
+.closest a {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 24px;
+  border-radius: 22px;
+  background: #ffffff;
+  font-size: 16px;
+  line-height: 1.4;
+  color: var(--deep);
+}
+.closest img {
+  flex: none;
+  width: 112px;
+  height: auto;
+  transition: rotate 0.6s var(--ease);
+}
+.closest strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.others {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 40px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.others a {
+  display: block;
+  padding-block: 15px;
+  border-bottom: 1px solid #a9c5de;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--deep);
+  transition: color 0.35s var(--ease);
+}
+.others strong {
+  font-weight: 600;
+}
+
+.expertises {
+  padding-block: 96px 48px;
+}
+.expertises ul {
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.expertises li a {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr) auto;
+  gap: 32px;
+  align-items: center;
+  min-height: 104px;
+  padding: 20px 28px;
+  border-top: 1px solid #c8d6e4;
+  color: var(--deep);
+  transition: color 0.35s var(--ease);
+}
+.expertises li:last-child a {
+  border-bottom: 1px solid #c8d6e4;
+}
+/* The row fills from the ground up. */
+.expertises li a::before {
+  position: absolute;
+  inset: -1px 0;
+  z-index: -1;
+  border-radius: 18px;
+  background: #0065a4;
+  clip-path: inset(100% 0 0 round 18px);
+  transition: clip-path 0.45s var(--ease);
+  content: '';
+}
+.expertises h3 {
+  font-size: clamp(20px, 1.9vw, 25px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: inherit;
+}
+.expertises p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+.expertises li svg {
+  transition: translate 0.45s var(--ease);
+}
+
+.help {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 64px;
+  padding-block: 48px 96px;
+}
+.help ul {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.help ul a {
+  display: flex;
+  align-items: center;
+  min-height: 54px;
+  padding-block: 10px;
+  border-bottom: 1px solid #c8d6e4;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--deep);
+}
+
+.request {
+  padding-block: 88px;
+  background: #0065a4;
+  color: #ffffff;
+  scroll-margin-top: 0;
+}
+.requestGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+  gap: 64px;
+  align-items: start;
+}
+.requestGrid :global(.inquiry-form) {
+  max-width: none;
+  border: 0;
+  background: #ffffff;
+  color: var(--ink);
+}
+.requestText {
+  position: sticky;
+  top: 150px;
+}
+.requestText h2 {
+  color: #ffffff;
+}
+.requestText p {
+  margin-top: 16px;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+.more {
+  padding-block: 80px 96px;
+}
+.moreHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  align-items: center;
+  justify-content: space-between;
+}
+.moreHead a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--deep);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.more ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.more li {
+  display: grid;
+}
+.more li a {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: 280px;
+  overflow: hidden;
+  padding: 22px;
+  border-radius: 16px;
+  background: var(--deep);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+}
+.more li img {
+  z-index: -2;
+  object-fit: cover;
+  transition: scale 0.7s var(--ease);
+}
+.more li a::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to top,
+    rgb(3 24 48 / 94%) 0,
+    rgb(3 24 48 / 78%) 70px,
+    rgb(3 24 48 / 0%) 190px
+  );
+  content: '';
+}
+
+@media (hover: hover) {
+  .closest a:hover img {
+    rotate: -8deg;
+  }
+  .closest a:hover strong,
+  .others a:hover {
+    color: #0065a4;
+  }
+  .others a:hover {
+    border-color: #0065a4;
+  }
+  .expertises li a:hover {
+    color: #ffffff;
+  }
+  .expertises li a:hover::before {
+    clip-path: inset(0 round 18px);
+  }
+  .expertises li a:hover svg {
+    translate: 6px 0;
+  }
+  .help ul a:hover {
+    border-color: var(--blue);
+    color: var(--blue);
+  }
+  .more li a:hover img {
+    scale: 1.05;
+  }
+}
+@media (max-width: 1000px) {
+  .hero {
+    min-height: 560px;
+  }
+  .heroText {
+    padding-bottom: 112px;
+  }
+  .context,
+  .help,
+  .requestGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+  .context,
+  .standards,
+  .request {
+    padding-block: 60px;
+  }
+  .archive {
+    margin-bottom: 60px;
+  }
+  .expertises {
+    padding-block: 60px 32px;
+  }
+  .help {
+    padding-block: 32px 60px;
+  }
+  .others {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .requestText {
+    position: static;
+    order: -1;
+  }
+}
+@media (max-width: 700px) {
+  /* Text at the foot of the photo, which stays clear above it. */
+  .hero {
+    min-height: 660px;
+  }
+  .hero::after {
+    background:
+      linear-gradient(rgb(3 24 48 / 66%), rgb(3 24 48 / 0%) 110px),
+      linear-gradient(
+        to top,
+        rgb(3 24 48 / 96%) 0,
+        rgb(3 24 48 / 84%) 300px,
+        rgb(3 24 48 / 0%) 450px
+      );
+  }
+  .heroText {
+    padding-block: 22px 104px;
+  }
+  .heroText p {
+    font-size: 17px;
+  }
+  .needs > div {
+    padding: 24px 22px 12px;
+  }
+  .needs ul {
+    grid-template-columns: minmax(0, 1fr);
+    margin-top: 8px;
+  }
+  .needs li {
+    padding: 14px 0;
+    border-top: 1px solid rgb(255 255 255 / 35%);
+    border-left: 0;
+  }
+  .needs li:first-child {
+    border-top: 0;
+  }
+  .risks {
+    padding: 26px 22px 28px;
+  }
+  .closest {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .closest a {
+    gap: 18px;
+    padding: 16px;
+    border-radius: 18px;
+  }
+  .closest img {
+    width: 84px;
+  }
+  .others {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .expertises li a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px 20px;
+    padding: 20px 0;
+  }
+  .expertises li p {
+    grid-row: 2;
+    grid-column: 1;
+  }
+  /* On a phone the other sectors slide sideways. */
+  .more {
+    padding-block: 52px 60px;
+  }
+  .more ul {
+    display: flex;
+    gap: 10px;
+    margin-inline: -20px;
+    padding-inline: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 20px;
+    scrollbar-width: none;
+  }
+  .more li {
+    flex: 0 0 76%;
+    scroll-snap-align: start;
+  }
+  .more li a {
+    min-height: 230px;
+    font-size: 18px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero > img {
+    animation: settle 1.6s var(--ease-enter) both;
+  }
+}
+@keyframes settle {
+  from {
+    scale: 1.08;
+  }
+}

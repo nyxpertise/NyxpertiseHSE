@@ -1,0 +1,147 @@
+/* News: one wide row per article, like the contents of a magazine. */
+.head {
+  padding-block: 28px 64px;
+  background:
+    radial-gradient(35% 70% at 90% 20%, #fff0cf 0%, transparent 70%),
+    radial-gradient(35% 70% at 5% 10%, #d6ecfb 0%, transparent 70%), #fbfcfe;
+}
+.head :global(.breadcrumbs) {
+  margin-bottom: 0;
+}
+.title {
+  max-width: 900px;
+  margin-top: 44px;
+}
+.kicker {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  color: #9a5b00;
+}
+.title h1 {
+  margin-top: 20px;
+  font-size: clamp(36px, 5.6vw, 80px);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.052em;
+  color: var(--deep);
+}
+.title h1 span {
+  color: #0065a4;
+}
+.title > p:last-child {
+  max-width: 36em;
+  margin-top: 22px;
+  font-size: 17px;
+  line-height: 1.6;
+  text-wrap: pretty;
+  color: #33475c;
+}
+.list {
+  margin-block: 24px 96px;
+  padding: 0;
+  list-style: none;
+}
+.list li + li {
+  border-top: 1px solid #e1ebf4;
+}
+.list a {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr) minmax(0, 380px) 40px;
+  gap: 32px;
+  align-items: center;
+  padding-block: 32px;
+  color: var(--deep);
+}
+.number {
+  align-self: start;
+  font-size: 44px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  color: #6b8cab;
+  transition: color 0.45s var(--ease);
+}
+.text {
+  display: grid;
+  gap: 12px;
+}
+.text small {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0065a4;
+}
+.text strong {
+  font-size: clamp(24px, 2.6vw, 38px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+.text > span {
+  max-width: 34em;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #43566b;
+}
+.photo {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border-radius: 22px;
+}
+.photo img {
+  object-fit: cover;
+  transition: scale 0.9s var(--ease);
+}
+.arrow {
+  color: #0065a4;
+  transition:
+    translate 0.45s var(--ease),
+    rotate 0.45s var(--ease);
+}
+.list a:focus-visible {
+  outline: 3px solid #0065a4;
+  outline-offset: 6px;
+  border-radius: 12px;
+}
+@media (hover: hover) {
+  .list a:hover .number {
+    color: #0065a4;
+  }
+  .list a:hover .photo img {
+    scale: 1.06;
+  }
+  .list a:hover .arrow {
+    rotate: 45deg;
+  }
+}
+@media (max-width: 900px) {
+  .list a {
+    grid-template-columns: 50px minmax(0, 1fr);
+    gap: 16px 18px;
+  }
+  .number {
+    font-size: 30px;
+  }
+  .photo {
+    grid-row: 1;
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 9;
+  }
+  .arrow {
+    display: none;
+  }
+  .head {
+    padding-bottom: 40px;
+  }
+  .title {
+    margin-top: 28px;
+  }
+  .list {
+    margin-bottom: 64px;
+  }
+}

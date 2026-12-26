@@ -1,0 +1,19 @@
+node_modules/
+.npm-cache/
+.playwright/
+.next/
+# Written by scripts/build-english.mjs
+src/en/
+src/app/(en)/
+out/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+next-env.d.ts
+.indexnow.json
+.env*
+!.env.example
+*.log
+.DS_Store
+.vercel/

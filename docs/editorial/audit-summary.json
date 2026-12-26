@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-14",
+  "sourceRows": 596,
+  "statuses": {
+    "Intégrée": 261,
+    "Partiellement": 185,
+    "À confirmer": 143,
+    "Brouillon": 5,
+    "Classée": 2
+  },
+  "pages": 159,
+  "endpoints": 166,
+  "publishedEndpoints": 164,
+  "agreedEndpoints": 165,
+  "missing": [],
+  "sourceResponses": 165,
+  "documents": 5,
+  "changed": [
+    "src/app/a-propos/page.tsx",
+    "src/app/certifications/[slug]/page.tsx",
+    "src/content/editorial-certifications.ts",
+    "src/content/editorial-offerings.ts",
+    "src/content/extended-pages.ts",
+    "src/content/service-details.ts",
+    "src/features/services/components/offering-detail.tsx",
+    "src/features/services/components/service-detail.tsx"
+  ],
+  "protectedFiles": [
+    "src/app/api/.gitkeep",
+    "src/app/api/contact/route.ts",
+    "src/app/api/demande-demo/route.ts",
+    "src/app/api/devis/route.ts",
+    "src/app/globals.css",
+    "src/app/site.css",
+    "src/components/layout/site-footer.tsx",
+    "src/components/layout/site-header.module.css",
+    "src/components/layout/site-header.tsx",
+    "src/features/home/components/hero-layout.module.css",
+    "src/features/home/components/hero-project-form.module.css",
+    "src/features/home/components/hero-project-form.tsx",
+    "src/hooks/use-inquiry-submit.ts",
+    "src/lib/validations/inquiry.ts"
+  ]
+}

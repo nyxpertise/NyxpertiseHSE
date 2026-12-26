@@ -1,0 +1,41 @@
+.shell {
+  padding-block: 28px 52px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  align-items: center;
+  gap: 48px;
+}
+.copy {
+  min-width: 0;
+}
+.badge {
+  display: block;
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  justify-self: center;
+}
+@media (max-width: 1000px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 32px;
+  }
+  .badge {
+    width: 240px;
+  }
+}
+@media (max-width: 700px) {
+  .shell {
+    padding-block: 20px 36px;
+  }
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .badge {
+    width: min(200px, 100%);
+  }
+}

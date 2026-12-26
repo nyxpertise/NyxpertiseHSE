@@ -1,0 +1,66 @@
+.home {
+  display: contents;
+  /* Tighter spacing between the home page sections. */
+  --space-section: clamp(44px, 5vw, 68px);
+  --home-champagne: #c9a66b;
+  --home-sky: #7dd3fc;
+  --home-silver: #bac6d4;
+}
+.home :global(.home-hero)::after {
+  content: '';
+  position: absolute;
+  z-index: 1;
+  width: 1000px;
+  height: 1000px;
+  right: -480px;
+  top: -640px;
+  border: 1px solid color-mix(in srgb, var(--home-sky) 24%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 90px color-mix(in srgb, var(--home-sky) 9%, transparent);
+  pointer-events: none;
+}
+.home :global(.home-hero h1 > span),
+.home :global(.home-hero .eyebrow),
+.home :global(.hero-local svg),
+.home :global(.hero-secondary svg) {
+  color: var(--home-sky);
+}
+.home :global(.home-hero .eyebrow > span) {
+  background: var(--home-champagne);
+}
+.home :global(.hero-description),
+.home :global(.hero-local),
+.home :global(.hero-secondary) {
+  color: var(--home-silver);
+}
+.home :global(.service-icon) {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--home-sky);
+}
+.home :global(.service-icon svg) {
+  color: var(--home-sky);
+}
+.home :global(.about-image-note) {
+  border-top: 2px solid var(--home-champagne);
+}
+.home :global(.about-image-note > div > span) {
+  color: var(--home-silver);
+}
+.home :global(.sector-index) {
+  color: var(--home-champagne);
+  background: color-mix(in srgb, var(--navy) 90%, transparent);
+  border-color: color-mix(in srgb, var(--home-champagne) 65%, transparent);
+}
+.home :global(.sector-tile-text p) {
+  color: var(--home-silver);
+}
+.home :global(.sector-tile-arrow) {
+  color: var(--home-sky);
+  background: color-mix(in srgb, var(--navy) 85%, transparent);
+  border-color: color-mix(in srgb, var(--home-champagne) 65%, transparent);
+}
+.home :global(.sector-tile:hover .sector-tile-arrow) {
+  color: var(--navy);
+  background: var(--home-sky);
+}

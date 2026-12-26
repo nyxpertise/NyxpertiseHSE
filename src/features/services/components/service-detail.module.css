@@ -1,0 +1,369 @@
+/* Expertise page: a wall of subjects, an explorer, then a staircase. */
+.hero {
+  --edge: max(40px, calc((100vw - 1280px) / 2));
+  position: relative;
+  overflow: hidden;
+  background: var(--deep);
+  color: #ffffff;
+}
+.heroText {
+  position: relative;
+  z-index: 1;
+  width: 50%;
+  min-height: 580px;
+  padding: 28px 32px 72px var(--edge);
+}
+.heroText :global(.breadcrumbs) :is(a, span, svg) {
+  color: #d2e4f5;
+}
+.heroText h1 {
+  margin-top: 84px;
+  font-size: clamp(30px, 3.6vw, 54px);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  color: #ffffff;
+}
+.heroText p {
+  max-width: 27em;
+  margin: 22px 0 32px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #d2e4f5;
+}
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+  gap: 64px;
+  padding-block: 80px;
+}
+.intro h2,
+.offers h2,
+.method h2,
+.help h2 {
+  font-size: clamp(24px, 2.3vw, 32px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.intro p {
+  max-width: 36em;
+  font-size: clamp(19px, 1.7vw, 24px);
+  line-height: 1.5;
+  letter-spacing: -0.012em;
+  text-wrap: pretty;
+  color: var(--deep);
+}
+.intro .note {
+  max-width: 46em;
+  margin-top: 24px;
+  padding: 18px 22px;
+  border-radius: 12px;
+  background: #e3f0fb;
+  font-size: 15px;
+  color: #24405e;
+}
+.offers {
+  padding-block: 80px;
+  background: var(--pale);
+}
+.norms {
+  padding-block: 88px;
+  background: #0065a4;
+}
+.norms h2 {
+  font-size: clamp(24px, 2.3vw, 32px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+.norms ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.norms li {
+  display: grid;
+}
+/* A white shape rises along the diagonal when a standard is pointed at. */
+.norms a {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  justify-content: space-between;
+  min-height: 138px;
+  overflow: hidden;
+  padding: 18px;
+  border: 1.5px solid rgb(255 255 255 / 45%);
+  border-radius: 18px;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #ffffff;
+  transition: color 0.35s var(--ease);
+}
+.norms a::before {
+  position: absolute;
+  inset: -2px;
+  z-index: -1;
+  background: #ffffff;
+  clip-path: polygon(0 100%, 100% 140%, 100% 140%, 0 140%);
+  transition: clip-path 0.6s var(--ease);
+  content: '';
+}
+.norms strong {
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+.norms a:focus-visible {
+  outline-color: #ffffff;
+}
+@media (hover: hover) {
+  .norms a:hover {
+    color: var(--deep);
+  }
+  .norms a:hover::before {
+    clip-path: polygon(0 -40%, 100% 0, 100% 140%, 0 140%);
+  }
+}
+.panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding-block: 80px;
+}
+.panels section {
+  padding: 34px;
+  border-radius: 20px;
+}
+.panels section:nth-child(n + 3) {
+  padding-block: 20px 0;
+}
+.objectives {
+  background: #dcebf8;
+}
+.deliverables {
+  background: #e6f1e6;
+}
+.panels h2 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+.panels ul {
+  display: grid;
+  gap: 12px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.panels li {
+  display: flex;
+  gap: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.panels svg {
+  flex: none;
+  margin-top: 3px;
+}
+.panels p {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #42566d;
+}
+.method {
+  padding-block: 80px;
+}
+/* Every step stands higher than the one before. */
+.stairs {
+  display: grid;
+  grid-template-columns: repeat(var(--steps), minmax(0, 1fr));
+  align-items: end;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.stairs li {
+  min-height: calc(280px + var(--level) * 190px);
+  padding: 24px 20px 28px;
+  border-radius: 20px 20px 0 0;
+  background: color-mix(in oklab, #dcebf8, #48b9ee calc(var(--level) * 110%));
+  color: var(--deep);
+  counter-increment: step;
+}
+.stairs li:last-child {
+  background: #0065a4;
+  color: #ffffff;
+}
+.stairs li::before {
+  display: block;
+  font-size: clamp(44px, 4.4vw, 64px);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.05em;
+  content: counter(step);
+}
+.stairs h3 {
+  margin-top: 22px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: inherit;
+}
+.stairs li p {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.help {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 64px;
+  padding-block: 80px;
+}
+.help ul {
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.help ul a {
+  display: flex;
+  align-items: center;
+  min-height: 54px;
+  padding-block: 10px;
+  border-bottom: 1px solid #c8d6e4;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--deep);
+}
+.help ul a:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+@media (max-width: 1000px) {
+  .hero {
+    --edge: 40px;
+  }
+  .heroText {
+    width: auto;
+    min-height: 0;
+    padding: 24px var(--edge) 32px;
+  }
+  .heroText h1 {
+    margin-top: 36px;
+  }
+  .intro,
+  .help {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .help {
+    gap: 48px;
+  }
+  .intro,
+  .offers,
+  .norms,
+  .panels,
+  .method,
+  .help {
+    padding-block: 56px;
+  }
+  .norms ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  /* The staircase becomes a stack that steps in from the left. */
+  .stairs {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+  .stairs li {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+    min-height: 0;
+    margin-left: calc((1 - var(--level)) * 12%);
+    padding: 20px;
+    border-radius: 18px;
+  }
+  .stairs li::before {
+    grid-row: span 2;
+    font-size: 40px;
+  }
+  .stairs h3 {
+    margin-top: 0;
+  }
+}
+@media (max-width: 767px) {
+  .hero {
+    --edge: 20px;
+  }
+  .panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .panels section {
+    padding: 26px 22px;
+  }
+  .panels section:nth-child(n + 3) {
+    padding: 12px 0 0;
+  }
+  .norms strong {
+    font-size: 21px;
+  }
+  .norms a {
+    padding: 14px;
+  }
+}
+@media (max-width: 360px) {
+  .norms ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (prefers-reduced-motion: no-preference) and (min-width: 1001px) {
+  @supports (animation-timeline: view()) {
+    .stairs {
+      view-timeline: --stairs;
+      overflow: clip;
+    }
+    .stairs li {
+      animation: rise linear both;
+      animation-timeline: --stairs;
+      animation-range: entry calc(var(--level) * 35%) entry
+        calc(55% + var(--level) * 35%);
+    }
+  }
+}
+@keyframes rise {
+  from {
+    translate: 0 100%;
+  }
+}
+/* Six narrow steps: keep the longest title inside its step. */
+@media (min-width: 1001px) and (max-width: 1280px) {
+  .stairs li {
+    padding-inline: 12px;
+  }
+  .stairs h3 {
+    font-size: 15px;
+  }
+}
+.intro .guide a {
+  font-weight: 600;
+  color: #0065a4;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.intro .guide {
+  margin-top: 18px;
+}

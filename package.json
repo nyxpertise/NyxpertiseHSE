@@ -1,0 +1,71 @@
+{
+  "name": "nyxpertisehse",
+  "version": "0.1.0",
+  "description": "Feature-based Next.js App Router project foundation",
+  "scripts": {
+    "english": "node scripts/build-english.mjs",
+    "dev": "npm run english && next dev",
+    "build": "npm run english && next build",
+    "start": "next start",
+    "lint": "eslint . --max-warnings 0",
+    "lint:fix": "eslint . --fix",
+    "typecheck": "npm run english && next typegen && tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "npm run english -- --check && vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "indexnow": "node scripts/indexnow.mjs",
+    "docs:generate": "node scripts/document-extension.mjs",
+    "test:compatibility": "playwright test --config playwright.compatibility.config.ts",
+    "seo:check": "node scripts/seo-check.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NaamyFatimaZahra/nyxpertisehse.git"
+  },
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "exceljs": "4.4.0",
+    "lucide-react": "1.91.0",
+    "next": "16.5.3",
+    "nodemailer": "10.6.11",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@fontsource-variable/geist": "5.3.1",
+    "@playwright/test": "1.66.0",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.5",
+    "@types/nodemailer": "8.0.2",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "eslint-config-prettier": "10.2.0",
+    "prettier": "3.10.2",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22 <25",
+    "npm": ">=10 <12"
+  },
+  "overrides": {
+    "exceljs": {
+      "unzipper": "0.12.5",
+      "uuid": "11.1.1"
+    }
+  }
+}

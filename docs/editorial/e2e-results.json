@@ -1,0 +1,39 @@
+{
+  "runs": [
+    {
+      "name": "editorial-e2e",
+      "stats": {
+        "startTime": "2026-12-14T02:36:13.401Z",
+        "duration": 315536.298,
+        "expected": 38,
+        "skipped": 3,
+        "unexpected": 1,
+        "flaky": 0
+      }
+    },
+    {
+      "name": "editorial-e2e-retry",
+      "stats": {
+        "startTime": "2026-12-14T02:43:28.013Z",
+        "duration": 159976.37300000002,
+        "expected": 0,
+        "skipped": 0,
+        "unexpected": 1,
+        "flaky": 0
+      }
+    },
+    {
+      "name": "editorial-e2e-isolated",
+      "stats": {
+        "startTime": "2026-12-14T02:46:47.816Z",
+        "duration": 163361.55,
+        "expected": 1,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    }
+  ],
+  "distinctPassedAfterIsolatedRetry": 39,
+  "plannedSkips": 3
+}

@@ -1,0 +1,103 @@
+.band {
+  position: relative;
+  padding-block: 26px 8px;
+  background:
+    radial-gradient(60% 120% at 50% 0%, #eaf5fd 0%, rgb(234 245 253 / 0) 70%),
+    #fff;
+  overflow: hidden;
+}
+.row {
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 9%,
+    #000 91%,
+    transparent
+  );
+  padding-block: 4px 10px;
+  overflow: hidden;
+}
+.track {
+  display: flex;
+  width: max-content;
+  animation: slide 160s linear infinite;
+  will-change: transform;
+}
+.row:hover .track {
+  animation-play-state: paused;
+}
+.group {
+  display: flex;
+  gap: 14px;
+  margin: 0;
+  padding: 0 14px 0 0;
+  list-style: none;
+}
+.tile {
+  display: grid;
+  place-items: center;
+  width: 176px;
+  height: 84px;
+  padding: 14px 20px;
+  border: 1px solid #e4ecf4;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(6 45 89 / 0.04);
+  transition:
+    border-color 0.35s var(--ease),
+    box-shadow 0.35s var(--ease),
+    transform 0.35s var(--ease);
+}
+.logo {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 52px;
+  object-fit: contain;
+  transition: transform 0.35s var(--ease);
+}
+.tile:hover {
+  border-color: #b9daf1;
+  box-shadow: 0 12px 28px rgb(6 45 89 / 0.1);
+  transform: translateY(-3px);
+}
+.tile:hover .logo {
+  transform: scale(1.04);
+}
+@keyframes slide {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (max-width: 760px) {
+  .band {
+    padding-block: 20px 6px;
+  }
+  .tile {
+    width: 136px;
+    height: 68px;
+    padding: 10px 14px;
+    border-radius: 13px;
+  }
+  .logo {
+    max-height: 42px;
+  }
+  .group {
+    gap: 10px;
+  }
+  .group {
+    padding-right: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track {
+    animation: none;
+  }
+  .row {
+    overflow-x: auto;
+  }
+}
+/* Keep the next section close to the logo row. */
+.band + :global(.section) {
+  padding-top: clamp(32px, 4vw, 48px);
+}

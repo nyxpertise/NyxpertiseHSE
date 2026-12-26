@@ -1,0 +1,134 @@
+.frame {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 56%;
+  overflow: hidden;
+}
+/* The text side of the hero stays calm. */
+.frame::after {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, var(--deep), rgb(5 36 70 / 0%) 38%);
+  content: '';
+}
+.wall {
+  position: absolute;
+  top: -130px;
+  left: 6%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  width: 104%;
+  rotate: -11deg;
+}
+.column {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+.column:nth-child(2) {
+  margin-top: -70px;
+}
+.tile {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: 138px;
+  overflow: hidden;
+  padding: 18px;
+  border-radius: 18px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+.short {
+  font-size: clamp(22px, 2vw, 30px);
+  letter-spacing: -0.04em;
+}
+.tile img {
+  object-fit: cover;
+}
+.blue {
+  background: #0065a4;
+  color: #ffffff;
+}
+.white {
+  background: #ffffff;
+  color: var(--deep);
+}
+.cyan {
+  background: var(--cyan);
+  color: var(--deep);
+}
+.line {
+  border: 1.5px solid rgb(143 213 248 / 55%);
+  color: #d2e4f5;
+}
+@media (max-width: 1000px) {
+  .frame {
+    position: relative;
+    width: 100%;
+    height: 340px;
+  }
+  .frame::after {
+    background: linear-gradient(var(--deep), rgb(5 36 70 / 0%) 30%);
+  }
+  .wall {
+    left: -4%;
+    width: 112%;
+  }
+}
+@media (max-width: 600px) {
+  .frame {
+    height: 280px;
+  }
+  .wall {
+    gap: 10px;
+    width: 124%;
+  }
+  .column {
+    gap: 10px;
+  }
+  .tile {
+    height: 104px;
+    padding: 13px;
+    border-radius: 14px;
+    font-size: 13px;
+  }
+  .short {
+    font-size: 19px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .tile {
+    animation: arrive 0.8s var(--ease-enter) both;
+  }
+  /* Neighbouring columns slide in opposite directions with the scroll. */
+  @supports (animation-timeline: scroll()) {
+    .column {
+      animation: up linear both;
+      animation-timeline: scroll();
+      animation-range: 0 700px;
+    }
+    .column:nth-child(2) {
+      animation-name: down;
+    }
+  }
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+    translate: 0 90px;
+  }
+}
+@keyframes up {
+  to {
+    translate: 0 -130px;
+  }
+}
+@keyframes down {
+  to {
+    translate: 0 130px;
+  }
+}

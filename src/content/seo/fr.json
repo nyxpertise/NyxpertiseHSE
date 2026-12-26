@@ -1,0 +1,293 @@
+{
+  "/solutions/veille-reglementaire": {
+    "description": "Veille réglementaire HSE au Maroc : NYXPERTISE HSE vous aide à identifier les textes applicables et à structurer votre démarche de conformité."
+  },
+  "/actualites": {
+    "description": "Articles et éclairages pratiques de NYXPERTISE HSE sur les démarches ISO, les audits internes et l’organisation de la conformité réglementaire."
+  },
+  "/ressources": {
+    "description": "Guides, FAQ, documentation et répertoire des organismes : les repères NYXPERTISE HSE pour préparer votre projet ISO, d’audit ou de conformité."
+  },
+  "/services/conseil-accompagnement-iso": {
+    "description": "Conseil et accompagnement ISO au Maroc : diagnostic, documentation, audits et préparation à la certification pour un système de management utile."
+  },
+  "/services/conseil-accompagnement-iso/management-risques": {
+    "description": "Identifiez les risques et les opportunités de vos activités et intégrez leur maîtrise à vos décisions, avec l’appui de NYXPERTISE HSE au Maroc."
+  },
+  "/services/conseil-accompagnement-iso/amelioration-continue": {
+    "description": "Définissez des indicateurs utiles et faites vivre votre système de management ISO au-delà du premier audit, avec un accompagnement au Maroc."
+  },
+  "/services/conseil-accompagnement-iso/iso-31000": {
+    "description": "Donnez un cadre commun à la gestion de vos risques avec les lignes directrices ISO 31000, une norme de conseil qui ne donne pas lieu à certification."
+  },
+  "/services/conseil-accompagnement-iso/iso-26001": {
+    "description": "Accompagnement RSE au Maroc : intégrez la responsabilité sociétale à vos décisions et à vos relations avec vos parties prenantes, selon l’ISO 26001."
+  },
+  "/services/audit-certification": {
+    "description": "Audit interne, audit fournisseur, audit à blanc, audit HSE et QHSE au Maroc : évaluez vos pratiques avec un regard structuré et opérationnel."
+  },
+  "/services/audit-certification/audit-interne": {
+    "description": "Audit interne ISO au Maroc : évaluez la mise en œuvre et l’efficacité de vos processus au regard du référentiel choisi et de vos objectifs."
+  },
+  "/services/audit-certification/audit-fournisseur": {
+    "description": "Audit fournisseur au Maroc : vérifiez la capacité de vos fournisseurs et sous-traitants à répondre aux exigences définies par votre organisation."
+  },
+  "/services/audit-certification/audit-blanc": {
+    "description": "Audit à blanc au Maroc : mettez votre organisation en situation avant l’audit de certification et repérez les actions qui restent à consolider."
+  },
+  "/services/audit-certification/audit-hse": {
+    "description": "Audit HSE et QHSE au Maroc : examinez vos pratiques de santé-sécurité, d’environnement et de qualité dans une approche cohérente des risques."
+  },
+  "/services/audit-certification/audit-securite-alimentaire": {
+    "description": "Audit de sécurité alimentaire au Maroc : évaluez vos pratiques sur le terrain et votre système de management de la sécurité des denrées."
+  },
+  "/services/audit-certification/audit-conformite-reglementaire": {
+    "description": "Audit de conformité réglementaire au Maroc : situez vos activités par rapport aux exigences applicables, dans un périmètre convenu ensemble."
+  },
+  "/services/audit-certification/audit-diagnostic": {
+    "description": "Audit diagnostic au Maroc : obtenez un état des lieux ciblé avant de lancer un projet de management ou de réorganiser votre démarche existante."
+  },
+  "/services/audit-certification/audit-processus": {
+    "description": "Audit de processus au Maroc : analysez une activité de bout en bout pour comprendre ses interfaces, sa maîtrise et sa contribution aux objectifs."
+  },
+  "/services/formation-professionnelle": {
+    "description": "Formation professionnelle ISO, QHSE, audit et sécurité alimentaire au Maroc : des programmes en inter, en intra ou sur mesure pour vos équipes."
+  },
+  "/services/formation-professionnelle/systemes-management-iso": {
+    "description": "Formation aux systèmes de management ISO au Maroc : comprenez les principes des normes ISO 9001, 14001, 45001 et 27001 et leur mise en œuvre."
+  },
+  "/services/formation-professionnelle/auditeur-interne": {
+    "description": "Formation d’auditeur interne au Maroc : préparez, conduisez et restituez un audit fondé sur les processus et sur des éléments factuels."
+  },
+  "/services/formation-professionnelle/securite-alimentaire-haccp": {
+    "description": "Formation HACCP et sécurité alimentaire au Maroc : renforcez les compétences de vos équipes sur l’ISO 22000 et les référentiels agroalimentaires."
+  },
+  "/services/formation-professionnelle/prevention-risques-hse": {
+    "description": "Formation HSE au Maroc : sensibilisez vos équipes aux risques professionnels, à la maîtrise opérationnelle et aux situations d’urgence."
+  },
+  "/services/formation-professionnelle/conformite-reglementaire": {
+    "description": "Formation à la conformité réglementaire HSE au Maroc : apprenez à organiser la veille et l’évaluation de la conformité dans votre entreprise."
+  },
+  "/services/formation-professionnelle/iso-9001": {
+    "description": "Formation ISO 9001 au Maroc : comprenez le management de la qualité et apprenez à relier ses principes aux processus de votre entreprise."
+  },
+  "/services/formation-professionnelle/iso-14001": {
+    "description": "Formation ISO 14001 au Maroc : organisez une démarche environnementale et distinguez les aspects, les impacts et les actions de maîtrise."
+  },
+  "/services/formation-professionnelle/iso-45001": {
+    "description": "Formation ISO 45001 au Maroc : les repères pour bâtir un système de santé et sécurité au travail ancré dans les situations réelles de travail."
+  },
+  "/services/formation-professionnelle/iso-22000": {
+    "description": "Formation ISO 22000 au Maroc : comprenez l’organisation d’un système de sécurité des denrées alimentaires et la maîtrise des dangers."
+  },
+  "/services/formation-professionnelle/iso-27001": {
+    "description": "Formation ISO/IEC 27001 au Maroc : les repères du management de la sécurité de l’information, à partir des risques et du périmètre concerné."
+  },
+  "/services/formation-professionnelle/risques-professionnels": {
+    "description": "Formation à la prévention des risques professionnels au Maroc : repérez les dangers au poste de travail et construisez des actions adaptées."
+  },
+  "/services/formation-professionnelle/ifs": {
+    "description": "Formation IFS au Maroc : identifiez le référentiel IFS adapté à votre activité et apprenez à organiser la préparation de vos équipes."
+  },
+  "/services/formation-professionnelle/gestion-urgences": {
+    "description": "Formation aux situations d’urgence au Maroc : préparez les rôles, les circuits d’alerte et les exercices utiles à une réponse coordonnée."
+  },
+  "/services/formation-professionnelle/amelioration-continue": {
+    "description": "Formation à l’amélioration continue au Maroc : observez, analysez, agissez et suivez les résultats pour traiter un problème opérationnel."
+  },
+  "/services/formation-professionnelle/intra-entreprise": {
+    "description": "Formation intra-entreprise au Maroc : réunissez vos équipes autour de cas issus de votre entreprise et d’un programme adapté à vos objectifs."
+  },
+  "/services/formation-professionnelle/iso-17025": {
+    "description": "Formation ISO/IEC 17025 au Maroc : comprenez l’organisation d’un laboratoire d’essais ou d’étalonnage et reliez management et technique."
+  },
+  "/services/inspection-controle-reglementaire": {
+    "description": "Inspection et contrôle réglementaire au Maroc : une activité en développement pour renforcer la maîtrise de vos équipements et installations."
+  },
+  "/services/inspection-controle-reglementaire/equipements-travail": {
+    "description": "Équipements de travail et appareils de levage au Maroc : un domaine d’inspection et de vérification envisagé, à cadrer selon votre besoin."
+  },
+  "/services/inspection-controle-reglementaire/equipements-pression": {
+    "description": "Équipements sous pression au Maroc : un domaine d’inspection envisagé, sous réserve des autorisations nécessaires. Précisez-nous votre besoin."
+  },
+  "/services/veille-reglementaire-conformite": {
+    "description": "Veille réglementaire et conformité au Maroc : anticipez les évolutions, tenez votre registre d’exigences et rendez vos obligations plus visibles."
+  },
+  "/services/veille-reglementaire-conformite/veille-hse": {
+    "description": "Veille réglementaire HSE au Maroc : organisez le suivi des évolutions législatives et réglementaires liées aux activités de votre entreprise."
+  },
+  "/services/veille-reglementaire-conformite/registre-exigences-legales": {
+    "description": "Registre des exigences légales au Maroc : identifiez et structurez les textes et les obligations applicables, selon votre périmètre."
+  },
+  "/services/veille-reglementaire-conformite/evaluation-conformite": {
+    "description": "Évaluation de la conformité au Maroc : examinez votre situation, identifiez les écarts et construisez un plan de mise en conformité priorisé."
+  },
+  "/services/veille-reglementaire-conformite/pilotage-digital": {
+    "description": "Pilotage digital de la conformité au Maroc : facilitez le suivi de vos obligations et de vos actions avec des solutions comme LEGANYX."
+  },
+  "/services/veille-reglementaire-conformite/suivi-reglementaire": {
+    "description": "Suivi réglementaire au Maroc : reliez les évolutions des textes aux responsabilités internes et aux actions à réexaminer dans votre organisation."
+  },
+  "/services/expertise-laboratoires": {
+    "description": "Expertise des laboratoires au Maroc : compétence technique, maîtrise des mesures et préparation à l’accréditation de votre laboratoire."
+  },
+  "/services/environnement-qhse/risques-operationnels": {
+    "description": "Management des risques opérationnels au Maroc : examinez les situations qui peuvent perturber la sécurité, la qualité et la continuité."
+  },
+  "/certifications/iso-9001": {
+    "description": "Préparez votre certification ISO 9001 au Maroc : structurez vos processus et placez la satisfaction client au cœur de votre organisation."
+  },
+  "/certifications/iso-14001": {
+    "title": "Certification ISO 14001 au Maroc — Environnement",
+    "description": "Préparez votre certification ISO 14001 au Maroc : intégrez les enjeux environnementaux au pilotage et aux pratiques de vos activités."
+  },
+  "/certifications/iso-45001": {
+    "title": "Certification ISO 45001 au Maroc — Santé et sécurité",
+    "description": "Préparez votre certification ISO 45001 au Maroc : développez la prévention et impliquez vos équipes dans la maîtrise des risques professionnels."
+  },
+  "/certifications/iso-27001": {
+    "title": "Certification ISO 27001 au Maroc — Sécurité des données",
+    "description": "Préparez votre certification ISO/IEC 27001 au Maroc : organisez la protection de l’information et la maîtrise des risques liés à vos données."
+  },
+  "/certifications/iso-22000": {
+    "title": "Certification ISO 22000 au Maroc — Sécurité alimentaire",
+    "description": "Préparez votre certification ISO 22000 au Maroc : structurez la maîtrise des dangers et la sécurité de vos denrées alimentaires."
+  },
+  "/certifications/iso-50001": {
+    "description": "Préparez votre certification ISO 50001 au Maroc : intégrez la performance énergétique à votre organisation et à vos décisions opérationnelles."
+  },
+  "/certifications/iso-37001": {
+    "description": "Préparez votre certification ISO 37001 au Maroc : structurez une démarche de prévention des risques de corruption adaptée à votre contexte."
+  },
+  "/certifications/iso-13485": {
+    "title": "Certification ISO 13485 au Maroc — Dispositifs médicaux",
+    "description": "Préparez votre certification ISO 13485 au Maroc : un système de management de la qualité adapté aux activités liées aux dispositifs médicaux."
+  },
+  "/certifications/iso-22301": {
+    "title": "Certification ISO 22301 au Maroc — Continuité d’activité"
+  },
+  "/secteurs/industrie-metallurgie": {
+    "description": "QHSE pour l’industrie et la métallurgie au Maroc : reliez maîtrise des procédés, prévention des risques et performance de vos systèmes."
+  },
+  "/secteurs/automobile": {
+    "description": "QHSE pour l’automobile et les équipementiers au Maroc : structurez vos pratiques qualité et l’évaluation de vos fournisseurs."
+  },
+  "/secteurs/agroalimentaire": {
+    "description": "QHSE pour l’agroalimentaire au Maroc : un accompagnement de vos équipes et de vos systèmes dédiés à la sécurité des denrées alimentaires."
+  },
+  "/secteurs/agriculture-elevage": {
+    "description": "QHSE pour l’agriculture et l’élevage au Maroc : intégrez les enjeux de qualité, d’environnement et de sécurité à vos activités agricoles."
+  },
+  "/secteurs/transport-logistique": {
+    "description": "QHSE pour le transport et la logistique au Maroc : développez des processus fiables et maîtrisez les risques liés aux flux et aux opérations."
+  },
+  "/secteurs/activites-portuaires": {
+    "description": "QHSE pour les activités portuaires au Maroc : reliez les exigences HSE aux réalités des opérations et à la coordination des intervenants."
+  },
+  "/secteurs/btp-construction": {
+    "description": "QHSE pour le BTP et la construction au Maroc : faites vivre vos démarches qualité, sécurité et environnement au plus près des chantiers."
+  },
+  "/secteurs/energie": {
+    "title": "Énergie & installations — Accompagnement QHSE au Maroc",
+    "description": "QHSE pour l’énergie et les installations techniques au Maroc : intégrez enjeux énergétiques et maîtrise des installations à votre pilotage."
+  },
+  "/secteurs/chimie-pharmaceutique": {
+    "title": "Chimie & pharmacie — Accompagnement QHSE au Maroc",
+    "description": "QHSE pour la chimie et l’industrie pharmaceutique au Maroc : des systèmes de management adaptés à de forts enjeux de qualité et de prévention."
+  },
+  "/secteurs/dispositifs-medicaux": {
+    "description": "QHSE pour les dispositifs médicaux au Maroc : structurez votre système qualité autour des spécificités de vos produits et de vos processus."
+  },
+  "/secteurs/services-tertiaire": {
+    "title": "Services & tertiaire — Accompagnement QHSE au Maroc",
+    "description": "QHSE pour les services et le tertiaire au Maroc : des démarches qualité et de sécurité de l’information utiles à vos équipes et à vos clients."
+  },
+  "/secteurs/laboratoires-essais-etalonnage": {
+    "title": "Laboratoires d’essais et d’étalonnage — QHSE au Maroc"
+  },
+  "/secteurs/organismes-techniques": {
+    "description": "Organismes techniques au Maroc : structurez responsabilités, compétences et traçabilité, en distinguant conseil, essais, inspection et décisions."
+  },
+  "/secteurs/institutions-publiques": {
+    "description": "Institutions publiques au Maroc : structurez vos processus, suivez vos obligations et organisez la continuité de vos activités et services."
+  },
+  "/actualites/preparer-demarche-certification-iso": {
+    "description": "Certification ISO, par où commencer ? Les étapes pour cadrer votre projet, mobiliser vos équipes et préparer votre organisation à l’audit."
+  },
+  "/actualites/audit-interne-outil-progres": {
+    "description": "Audit interne : au-delà du constat, une démarche concrète pour comprendre vos processus, préparer l’audit et orienter les actions de progrès."
+  },
+  "/actualites/organiser-veille-reglementaire-hse": {
+    "description": "Veille réglementaire HSE : périmètre, registre des exigences et suivi des actions, les repères pour structurer votre démarche de conformité."
+  },
+  "/ressources/documents": {
+    "title": "Demander une documentation ISO, audit ou formation"
+  },
+  "/ressources/organismes-controle": {
+    "description": "Répertoire des organismes de contrôle au Maroc : autorités, agences, laboratoires, organismes d’inspection, fédérations et référentiels."
+  },
+  "/mentions-legales": {
+    "description": "Mentions légales du site NYXPERTISE HSE : éditeur, coordonnées de contact, contenus et illustrations, distinction entre conseil et certification."
+  },
+  "/politique-confidentialite": {
+    "description": "Politique de confidentialité de NYXPERTISE HSE : utilisation des données transmises par les formulaires de contact et de demande de devis."
+  },
+  "/zones-intervention/casablanca": {
+    "title": "Conseil ISO, audit et QHSE à Casablanca",
+    "description": "Conseil ISO et QHSE à Casablanca : un projet cadré selon vos sites et les interfaces entre siège, production, prestataires et fonctions support."
+  },
+  "/zones-intervention/rabat": {
+    "title": "Conseil ISO, audit et QHSE à Rabat",
+    "description": "Conseil ISO et QHSE à Rabat : une démarche qui part de la qualité de vos prestations, de vos responsabilités et de la sécurité des informations."
+  },
+  "/zones-intervention/tanger": {
+    "title": "Conseil ISO, audit et QHSE à Tanger",
+    "description": "Conseil ISO et QHSE à Tanger : exigences des donneurs d’ordre, maîtrise des fournisseurs et coordination pour l’automobile et la logistique."
+  },
+  "/zones-intervention/kenitra": {
+    "title": "Conseil ISO, audit et QHSE à Kénitra",
+    "description": "Conseil ISO et QHSE à Kénitra : un diagnostic de vos pratiques de production, des critères de vos clients et des preuves à réunir avant l’audit."
+  },
+  "/zones-intervention/agadir": {
+    "title": "Conseil ISO, audit et QHSE à Agadir",
+    "description": "Conseil ISO et QHSE à Agadir : flux de denrées, maîtrise des dangers et compétences des équipes pour vos projets agricoles et alimentaires."
+  },
+  "/zones-intervention/marrakech": {
+    "title": "Conseil ISO, audit et QHSE à Marrakech",
+    "description": "Conseil ISO et QHSE à Marrakech : reliez qualité de service, prévention et suivi des actions pour vos activités de services ou de construction."
+  },
+  "/zones-intervention/zones-industrielles": {
+    "title": "Conseil ISO et QHSE en zones industrielles au Maroc",
+    "description": "Conseil ISO et QHSE en zones industrielles au Maroc : distinguez les règles communes et les conditions propres à chacun de vos sites."
+  },
+  "/": {
+    "description": "Cabinet de conseil, audit, formation et conformité réglementaire au Maroc. Un accompagnement pragmatique pour vos systèmes de management et votre performance."
+  },
+  "/a-propos": {
+    "description": "Découvrez NYXPERTISE HSE, cabinet de conseil, audit et formation au Maroc. Une approche technique, humaine et organisationnelle de la performance."
+  },
+  "/services": {
+    "description": "Découvrez les quatre pôles NYXPERTISE HSE et notre offre de veille réglementaire au Maroc. Des démarches adaptées aux réalités de votre entreprise."
+  },
+  "/certifications": {
+    "description": "ISO 9001, 14001, 45001, 27001, 22000, 50001, 37001 et 13485 : trouvez le référentiel adapté et préparez votre démarche avec NYXPERTISE HSE."
+  },
+  "/secteurs": {
+    "description": "Industrie, agroalimentaire, BTP, énergie, logistique et services : un accompagnement QHSE adapté aux enjeux de votre secteur."
+  },
+  "/solutions": {
+    "description": "Découvrez LEGANYX, la solution présentée par NYXPERTISE HSE pour piloter votre conformité réglementaire au Maroc, et demandez une démonstration."
+  },
+  "/solutions/leganyx": {
+    "description": "Centralisez vos exigences réglementaires et structurez le suivi de vos obligations avec LEGANYX, la solution présentée par NYXPERTISE HSE."
+  },
+  "/zones-intervention": {
+    "description": "Basé à Casablanca, NYXPERTISE HSE accompagne vos projets au Maroc. Échangeons sur les modalités d’intervention adaptées à vos sites."
+  },
+  "/contact": {
+    "description": "Contactez Hassani Mohammed, directeur et auditeur chez NYXPERTISE HSE à Casablanca. Conseil ISO, audit, formation et conformité au Maroc."
+  },
+  "/demande-devis": {
+    "description": "Présentez votre besoin à NYXPERTISE HSE et construisons un accompagnement adapté en conseil ISO, audit, formation ou conformité réglementaire."
+  }
+}
