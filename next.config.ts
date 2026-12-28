@@ -1,5 +1,8 @@
 import type { NextConfig } from 'next';
+import { checkDeployment } from './src/config/deployment.config';
 import { permanentRedirects } from './src/config/redirects.config';
+
+checkDeployment(process.env);
 
 const site = new URL(process.env.SITE_URL ?? 'http://localhost:3000');
 const indexable = process.env.SITE_INDEXABLE === 'true';

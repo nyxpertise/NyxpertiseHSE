@@ -367,6 +367,23 @@ Notre positionnement : NYXPERTISE HSE – Conseil, Audit, Certification, Formati
 
 <!-- EXTENSION-DOCS -->
 
+## Mise en ligne sur Vercel
+
+Variables à définir dans Settings > Environment Variables, pour **Production** :
+
+| Variable                 | Valeur                                                |
+| ------------------------ | ----------------------------------------------------- |
+| SITE_URL                 | https://nyxpertisehse.com (sans www, sans / à la fin) |
+| SITE_INDEXABLE           | true                                                  |
+| SMTP_USER, SMTP_PASSWORD | boîte d’envoi des formulaires (secrets)               |
+| CONTACT_TO_EMAIL         | adresse qui reçoit les demandes                       |
+
+Sans SITE_URL ou SITE_INDEXABLE, le déploiement de production s’arrête et la version en ligne ne change pas (src/config/deployment.config.ts). Ne pas les définir pour Preview : ces versions restent hors de Google.
+
+Dans Domains, nyxpertisehse.com est relié à Production et www redirige vers lui (308). SITE_URL doit toujours être le domaine relié à Production, sinon les deux redirections tournent en boucle et le site ne s’ouvre plus. Une variable modifiée n’agit qu’après un nouveau déploiement.
+
+Après chaque changement de réglage : npm run seo:check contrôle le site en ligne.
+
 ## Première extension du site
 
 L’extension conserve les 65 pages existantes et porte le périmètre à 132 endpoints : 127 pages HTML, robots.txt, sitemap.xml et 3 API. Voir [architecture](docs/ARCHITECTURE.md), [routes](docs/ROUTES.md), [mapping SEO](docs/SEO-MAPPING.md), [API](docs/API.md), [validations métier](docs/BUSINESS-VALIDATION.md) et [rapport de tests](docs/TEST-REPORT.md).
